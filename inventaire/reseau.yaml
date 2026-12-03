@@ -7,8 +7,7 @@ reseaux:
     a_confirmer: true
     notes: Plage DHCP et réservations à relever sur la box.
 
-wifi: []
-#  - ssid: MonSSID
-#    reseau: lan
-#    bandes: [2.4GHz, 5GHz]
-#    secret: "gestionnaire de mots de passe > Moulin > Wi-Fi"
+wifi:
+  - ssid: Moulin Frat
+    reseau: lan
+    secret: "gestionnaire de mots de passe > Moulin > Wi-Fi"

@@ -87,6 +87,10 @@ dups = {i for i in all_ids if all_ids.count(i) > 1}
 for d in sorted(dups):
     errors.append(f"identifiant utilisé plusieurs fois : {d}")
 
+for w in reseau_doc.get("wifi", []):
+    if w["reseau"] not in reseaux:
+        errors.append(f"Wi-Fi {w['ssid']} : réseau inconnu « {w['reseau']} »")
+
 for z in zones.values():
     if z.get("parent") and z["parent"] not in zones:
         errors.append(f"zone {z['id']} : parent inconnu « {z['parent']} »")
@@ -287,6 +291,11 @@ for net in reseaux.values():
     for ip, e in sorted(rows, key=lambda x: ipaddress.ip_address(x[0]) if x[0] else ipaddress.ip_address("0.0.0.0")):
         admin = e["reseau"].get("admin", "—")
         r.append(f"| {ip or 'DHCP'} | {e['nom']} `{e['id']}` | {admin} |")
+wifis = reseau_doc.get("wifi", [])
+if wifis:
+    r.append("\n## Wi-Fi\n\n| SSID | Réseau | Bandes | Mot de passe |\n|---|---|---|---|")
+    for w in wifis:
+        r.append(f"| {w['ssid']} | {reseaux.get(w['reseau'], {}).get('nom', w['reseau'])} | {', '.join(w.get('bandes', [])) or '—'} | {w.get('secret', '—')} |")
 (DOCS / "reseau.md").write_text("\n".join(r) + "\n", encoding="utf-8")
 
 print("docs/ régénéré.")

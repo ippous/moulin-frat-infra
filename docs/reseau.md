@@ -15,3 +15,9 @@ Passerelle : 192.168.1.1
 | DHCP | PC de contrôle `pc-controle` | — |
 | DHCP | Google Home `google-home` | — |
 | 192.168.1.1 | Box internet `box-internet` | — |
+
+## Wi-Fi
+
+| SSID | Réseau | Bandes | Mot de passe |
+|---|---|---|---|
+| Moulin Frat | LAN principal | — | gestionnaire de mots de passe > Moulin > Wi-Fi |
