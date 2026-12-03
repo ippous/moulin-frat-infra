@@ -23,8 +23,8 @@
 
 | Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |
 |---|---|---|---|---|
-| Pompe d'arrosage 1 `pompe-arrosage-1`<br/>📍 Sous le moulin | pompe | — | td-pompes-arrosage-c01 (Pompe d'arrosage 1) | — |
-| Pompe d'arrosage 2 `pompe-arrosage-2`<br/>📍 Sous le moulin | pompe | — | td-pompes-arrosage-c02 (Pompe d'arrosage 2) | — |
+| Pompe d'arrosage 1 `pompe-arrosage-1`<br/>📍 Sous le moulin | pompe | — | bt-selecteur-pompes-p1 (Position pompe 1) | — |
+| Pompe d'arrosage 2 `pompe-arrosage-2`<br/>📍 Sous le moulin | pompe | — | bt-selecteur-pompes-p2 (Position pompe 2) | — |
 | Pompe de la clairière ⚠️ `pompe-clairiere`<br/>📍 Sous le moulin | pompe | — | td-pompe-clairiere-c01 (Pompe clairière) | — |
 
 ## Le Moulin Frat › Turbine

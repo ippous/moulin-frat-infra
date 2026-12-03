@@ -1,45 +1,109 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
-  "required": ["id", "nom", "zone"],
+  "required": [
+    "id",
+    "nom",
+    "zone"
+  ],
   "additionalProperties": false,
   "$defs": {
-    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
   },
   "properties": {
-    "id": {"$ref": "#/$defs/id"},
-    "nom": {"type": "string"},
-    "zone": {"type": "string"},
-    "alimente_par": {"type": ["string", "null"]},
-    "carnet": {"type": "string"},
-    "a_confirmer": {"type": "boolean"},
-    "notes": {"type": "string"},
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "nom": {
+      "type": "string"
+    },
+    "zone": {
+      "type": "string"
+    },
+    "alimente_par": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "carnet": {
+      "type": "string"
+    },
+    "a_confirmer": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string"
+    },
     "protections": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "type"],
+        "required": [
+          "id",
+          "type"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": {"$ref": "#/$defs/id"},
-          "type": {"enum": ["interrupteur-differentiel", "disjoncteur-differentiel", "disjoncteur", "disjoncteur-general", "parafoudre", "contacteur", "autre"]},
-          "calibre_a": {"type": "number"},
-          "sensibilite_ma": {"type": "number"},
-          "classe": {"type": "string", "description": "AC, A, F, Hpi…"},
-          "a_confirmer": {"type": "boolean"},
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "type": {
+            "enum": [
+              "interrupteur-differentiel",
+              "disjoncteur-differentiel",
+              "disjoncteur",
+              "disjoncteur-general",
+              "parafoudre",
+              "contacteur",
+              "commutateur",
+              "autre"
+            ]
+          },
+          "calibre_a": {
+            "type": "number"
+          },
+          "sensibilite_ma": {
+            "type": "number"
+          },
+          "classe": {
+            "type": "string",
+            "description": "AC, A, F, Hpi…"
+          },
+          "a_confirmer": {
+            "type": "boolean"
+          },
           "circuits": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["id", "libelle"],
+              "required": [
+                "id",
+                "libelle"
+              ],
               "additionalProperties": false,
               "properties": {
-                "id": {"$ref": "#/$defs/id"},
-                "libelle": {"type": "string"},
-                "calibre_a": {"type": "number"},
-                "section_mm2": {"type": "number"},
-                "a_confirmer": {"type": "boolean"},
-                "notes": {"type": "string"}
+                "id": {
+                  "$ref": "#/$defs/id"
+                },
+                "libelle": {
+                  "type": "string"
+                },
+                "calibre_a": {
+                  "type": "number"
+                },
+                "section_mm2": {
+                  "type": "number"
+                },
+                "a_confirmer": {
+                  "type": "boolean"
+                },
+                "notes": {
+                  "type": "string"
+                }
               }
             }
           }

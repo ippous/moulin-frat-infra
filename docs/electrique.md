@@ -6,6 +6,14 @@ Trait plein : alimentation. Pointillé : commande / liaison.
 
 ```mermaid
 flowchart LR
+  bt_selecteur_pompes[["Boîtier sélecteur pompes d'arrosage ⚠️"]]
+  td_pompes_arrosage_c01 --> bt_selecteur_pompes
+  bt_selecteur_pompes_sel{"commutateur ?A"}
+  bt_selecteur_pompes --> bt_selecteur_pompes_sel
+  bt_selecteur_pompes_p1("bt-selecteur-pompes-p1<br/>Position pompe 1 — ?A")
+  bt_selecteur_pompes_sel --> bt_selecteur_pompes_p1
+  bt_selecteur_pompes_p2("bt-selecteur-pompes-p2<br/>Position pompe 2 — ?A")
+  bt_selecteur_pompes_sel --> bt_selecteur_pompes_p2
   td_maison[["Tableau principal — maison ⚠️"]]
   td_maison_ag{"interrupteur-differentiel 40A 30mA"}
   td_maison --> td_maison_ag
@@ -21,22 +29,20 @@ flowchart LR
   td_pompes_arrosage[["Commandes pompes d'arrosage ⚠️"]]
   td_pompes_arrosage_p1{"autre ?A"}
   td_pompes_arrosage --> td_pompes_arrosage_p1
-  td_pompes_arrosage_c01("td-pompes-arrosage-c01<br/>Pompe d'arrosage 1 — ?A ⚠️")
+  td_pompes_arrosage_c01("td-pompes-arrosage-c01<br/>Départ pompes d'arrosage (vers le boîtier sélecteur) — ?A ⚠️")
   td_pompes_arrosage_p1 --> td_pompes_arrosage_c01
-  td_pompes_arrosage_c02("td-pompes-arrosage-c02<br/>Pompe d'arrosage 2 — ?A ⚠️")
-  td_pompes_arrosage_p1 --> td_pompes_arrosage_c02
   pompe_arrosage_1["Pompe d'arrosage 1"]
   irricall_gsm -.-> pompe_arrosage_1
   pompe_arrosage_2["Pompe d'arrosage 2"]
   irricall_gsm -.-> pompe_arrosage_2
   pompe_arrosage_1["Pompe d'arrosage 1"]
-  td_pompes_arrosage_c01 --> pompe_arrosage_1
+  bt_selecteur_pompes_p1 --> pompe_arrosage_1
   z_local_technique_pompage(["Local technique pompage"])
   pompe_arrosage_1 == eau ==> z_local_technique_pompage
   z_maraichage_citernes(["Citernes souples"])
   z_local_technique_pompage == eau ==> z_maraichage_citernes
   pompe_arrosage_2["Pompe d'arrosage 2"]
-  td_pompes_arrosage_c02 --> pompe_arrosage_2
+  bt_selecteur_pompes_p2 --> pompe_arrosage_2
   z_local_technique_pompage(["Local technique pompage"])
   pompe_arrosage_2 == eau ==> z_local_technique_pompage
   z_maraichage_citernes(["Citernes souples"])

@@ -11,8 +11,5 @@ protections:
     a_confirmer: true
     circuits:
       - id: td-pompes-arrosage-c01
-        libelle: Pompe d'arrosage 1
-        a_confirmer: true
-      - id: td-pompes-arrosage-c02
-        libelle: Pompe d'arrosage 2
+        libelle: Départ pompes d'arrosage (vers le boîtier sélecteur)
         a_confirmer: true

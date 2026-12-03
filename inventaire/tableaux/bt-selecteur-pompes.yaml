@@ -1,0 +1,16 @@
+# Boîtier électrique sur le côté du moulin : choix de la pompe d'arrosage qui fonctionne.
+id: bt-selecteur-pompes
+nom: Boîtier sélecteur pompes d'arrosage
+zone: annexe-moulin
+alimente_par: td-pompes-arrosage-c01
+a_confirmer: true
+notes: "Sur le côté du moulin. Permet de sélectionner la pompe qui va fonctionner (1 ou 2) ; la marche/arrêt vient de l'IRRICALL dans l'atelier électrique. Câblage exact à vérifier."
+protections:
+  - id: bt-selecteur-pompes-sel
+    type: commutateur
+    a_confirmer: true
+    circuits:
+      - id: bt-selecteur-pompes-p1
+        libelle: Position pompe 1
+      - id: bt-selecteur-pompes-p2
+        libelle: Position pompe 2

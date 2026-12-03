@@ -1,6 +1,7 @@
 # 3 pompes sous le moulin :
 #  - 2 pompes d'arrosage : remplissent les citernes de la parcelle maraîchage en passant par
-#    le local technique pompage ; commandes (IRRICALL) dans l'atelier électrique ;
+#    le local technique pompage ; marche/arrêt par l'IRRICALL dans l'atelier électrique,
+#    choix de la pompe par le boîtier sélecteur sur le côté du moulin ;
 #  - 1 pompe pour la clairière : commandée par le tableau sous le hangar de la ferme.
 equipements:
   - id: irricall-gsm
@@ -25,7 +26,7 @@ equipements:
     categorie: pompe
     zone: annexe-moulin
     emplacement: Sous le moulin
-    circuit: td-pompes-arrosage-c01
+    circuit: bt-selecteur-pompes-p1
     dessert: [local-technique-pompage, maraichage-citernes]
     notes: Remplit les citernes de la parcelle maraîchage en passant par le local technique pompage.
 
@@ -34,7 +35,7 @@ equipements:
     categorie: pompe
     zone: annexe-moulin
     emplacement: Sous le moulin
-    circuit: td-pompes-arrosage-c02
+    circuit: bt-selecteur-pompes-p2
     dessert: [local-technique-pompage, maraichage-citernes]
     notes: Remplit les citernes de la parcelle maraîchage en passant par le local technique pompage.
 
