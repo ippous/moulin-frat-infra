@@ -125,7 +125,7 @@ batiments:
         image: plans/ferme/grange-ecurie-hangar.png
         pieces:
           - { nom: Hangar, zone: ferme-hangar, a_confirmer: true }
-          - { nom: Grange }
+          - { nom: Grange, zone: ferme-atelier-bergerie, notes: "Grange appelée à devenir l'atelier" }
           - { nom: Écurie, zone: ferme-ecurie, a_confirmer: true }
           - { nom: Local 2 }
       - niveau: 1er étage

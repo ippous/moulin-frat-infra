@@ -173,7 +173,7 @@ Pas encore dans Carnet.
 | Pièce (plan) | Lieu Carnet | Notes |
 |---|---|---|
 | Hangar | [Hangar](https://todo.jaume-eric.com/objets/097b8174-0e99-49aa-abd2-ca16eb78d654) ⚠️ |  |
-| Grange | — |  |
+| Grange | [Atelier (Bergerie)](https://todo.jaume-eric.com/objets/4d3b4e92-3aeb-4424-9dc4-fd25c0308d2d) | Grange appelée à devenir l'atelier |
 | Écurie | [Écurie](https://todo.jaume-eric.com/objets/d5d60feb-bb3d-4522-b7a5-46c91e18b587) ⚠️ |  |
 | Local 2 | — |  |
 
