@@ -27,3 +27,12 @@ equipements:
     categorie: pompe
     zone: local-technique-pompage
     a_confirmer: true
+
+  - id: pompe-clairiere
+    nom: Pompe de la clairière
+    categorie: pompe
+    zone: annexe-moulin
+    emplacement: Sous le moulin
+    circuit: td-pompe-clairiere-c01
+    a_confirmer: true
+    notes: Une des 3 pompes situées sous le moulin ; commandée depuis le tableau pompe clairière.

@@ -1,0 +1,15 @@
+# Tableau de commande de la pompe de la clairière.
+id: td-pompe-clairiere
+nom: Tableau pompe clairière
+zone: ferme-hangar
+alimente_par: null
+a_confirmer: true
+notes: "Sur le mur extérieur, à gauche de l'atelier (ancienne grange), sous le hangar, à l'arrière de l'atelier. Alimentation amont à relever."
+protections:
+  - id: td-pompe-clairiere-p1
+    type: autre
+    a_confirmer: true
+    circuits:
+      - id: td-pompe-clairiere-c01
+        libelle: Pompe clairière
+        a_confirmer: true

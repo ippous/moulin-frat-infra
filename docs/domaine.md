@@ -49,7 +49,7 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
   - [Pâtures](https://todo.jaume-eric.com/objets/7aa5f12c-0cc8-4daf-9053-cdee65099413) `patures`
   - [Annexe](https://todo.jaume-eric.com/objets/8b25c5ff-2381-4564-b5e8-ab8335143f5b) `annexe`
     - [Maison Carrière](https://todo.jaume-eric.com/objets/e807218d-d75c-48c4-87e9-cc780565b07a) `annexe-maison-carriere`
-    - [Moulin](https://todo.jaume-eric.com/objets/8bee4ddd-0323-4aa7-8f5e-eaa595a12473) `annexe-moulin`
+    - [Moulin](https://todo.jaume-eric.com/objets/8bee4ddd-0323-4aa7-8f5e-eaa595a12473) `annexe-moulin` — 1 équipement(s)
     - [Salle de sport](https://todo.jaume-eric.com/objets/8735d00d-b548-43a0-bd28-6f2ce59ec2ff) `annexe-salle-sport`
     - [PoolHouse](https://todo.jaume-eric.com/objets/2173aee0-64c6-4c1e-83c4-2a03dbbac1c3) `annexe-pool-house`
     - [Abri voiture](https://todo.jaume-eric.com/objets/5aa003a7-1dff-4cae-8813-559c0f9fecf0) `annexe-abri-voiture`

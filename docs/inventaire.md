@@ -21,6 +21,12 @@
 | Pompe 1 ⚠️ `pompe-1` | pompe | — | — | — |
 | Pompe 2 ⚠️ `pompe-2` | pompe | — | — | — |
 
+## Le Moulin Frat › Annexe › Moulin
+
+| Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |
+|---|---|---|---|---|
+| Pompe de la clairière ⚠️ `pompe-clairiere`<br/>📍 Sous le moulin | pompe | — | td-pompe-clairiere-c01 (Pompe clairière) | — |
+
 ## Le Moulin Frat › Turbine
 
 | Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |
