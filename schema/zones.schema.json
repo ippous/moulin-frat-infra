@@ -30,7 +30,8 @@
               "piece",
               "exterieur",
               "local-technique",
-              "projet"
+              "projet",
+              "niveau"
             ]
           },
           "parent": {

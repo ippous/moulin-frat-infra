@@ -61,6 +61,21 @@ zones:
   type: batiment
   parent: moulin-frat
   carnet: https://todo.jaume-eric.com/objets/7bea609d-0082-490e-ab61-ecaa8dfbf84a
+- id: maison-rdc
+  nom: RDC (maison)
+  type: niveau
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/6b779188-e85b-46e5-be9f-14dc18cb8a81
+- id: maison-1er
+  nom: 1er étage (maison)
+  type: niveau
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/fc8bfc32-e530-4cca-a51b-3513019b48fa
+- id: maison-2e
+  nom: 2e étage (maison)
+  type: niveau
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/c887db05-b4fe-4161-8f35-543c24aa7137
 - id: maison-auvent
   nom: Auvent
   type: exterieur
@@ -69,32 +84,32 @@ zones:
 - id: maison-entree
   nom: Entrée
   type: piece
-  parent: maison
+  parent: maison-rdc
   carnet: https://todo.jaume-eric.com/objets/919eaf13-32df-464e-b5da-e19b7c4499f7
 - id: maison-wc-rdc
   nom: WC RDC
   type: piece
-  parent: maison
+  parent: maison-rdc
   carnet: https://todo.jaume-eric.com/objets/0d29270c-d94a-4c52-a6c6-f6f164ac657d
 - id: maison-cuisine
   nom: Cuisine
   type: piece
-  parent: maison
+  parent: maison-rdc
   carnet: https://todo.jaume-eric.com/objets/46d5555c-8f2c-4051-b43c-73fecb59a619
 - id: maison-dressing-rdc
   nom: Dressing RDC
   type: piece
-  parent: maison
+  parent: maison-rdc
   carnet: https://todo.jaume-eric.com/objets/37569205-496c-41ba-8f17-51dc42bfd94b
 - id: maison-salle-a-manger
   nom: Salle à Manger
   type: piece
-  parent: maison
+  parent: maison-rdc
   carnet: https://todo.jaume-eric.com/objets/c14ce54a-1cef-4080-a69e-f304aa6d56f5
 - id: maison-salon
   nom: Salon
   type: piece
-  parent: maison
+  parent: maison-rdc
   carnet: https://todo.jaume-eric.com/objets/afee6c2c-2d86-468c-aaa4-9aab75742db0
 - id: maison-balcon
   nom: Balcon
@@ -104,57 +119,57 @@ zones:
 - id: maison-jardin-hiver
   nom: Jardin d'Hiver
   type: piece
-  parent: maison
+  parent: maison-rdc
   carnet: https://todo.jaume-eric.com/objets/9de24930-44ab-4b10-8e15-aba640e012a5
 - id: maison-notre-chambre
   nom: Notre Chambre
   type: piece
-  parent: maison
+  parent: maison-1er
   carnet: https://todo.jaume-eric.com/objets/3868b63d-9b01-4773-a4f8-3e739368bfee
 - id: maison-bureau-sylvain
   nom: Bureau Sylvain
   type: piece
-  parent: maison
+  parent: maison-1er
   carnet: https://todo.jaume-eric.com/objets/c0dd52e0-ca71-4923-858c-d2aa2e88aa2f
 - id: maison-bureau-eric
   nom: Bureau Éric
   type: piece
-  parent: maison
+  parent: maison-1er
   carnet: https://todo.jaume-eric.com/objets/f2815206-a1f2-437f-afb1-49720e469ad1
 - id: maison-chambre-salle-eau
   nom: Chambre avec Salle d'eau
   type: piece
-  parent: maison
+  parent: maison-1er
   carnet: https://todo.jaume-eric.com/objets/fca51d56-d536-4aec-8aec-e94a3f15272f
 - id: maison-salle-de-bain
   nom: Salle de Bain
   type: piece
-  parent: maison
+  parent: maison-1er
   carnet: https://todo.jaume-eric.com/objets/0d20ef2b-a61d-4d41-9403-3f2f98fa6ec2
 - id: maison-douche
   nom: Douche
   type: piece
-  parent: maison
+  parent: maison-1er
   carnet: https://todo.jaume-eric.com/objets/c73140f9-2985-4b0b-9e01-65f09ebe0d88
 - id: maison-dressing
   nom: Dressing
   type: piece
-  parent: maison
+  parent: maison-1er
   carnet: https://todo.jaume-eric.com/objets/b7fea766-4520-4b75-be79-49055ef6aadc
 - id: maison-grande-chambre
   nom: Grande Chambre
   type: piece
-  parent: maison
+  parent: maison-1er
   carnet: https://todo.jaume-eric.com/objets/0f7b590b-c897-465e-a55f-f238f920bcbc
 - id: maison-chambre-mansardee-moulin
   nom: Chambre Mansardée côté Moulin
   type: piece
-  parent: maison
+  parent: maison-2e
   carnet: https://todo.jaume-eric.com/objets/47eea731-a8d8-4ba8-9435-53dd120e57ec
 - id: maison-chambre-mansardee-cour
   nom: Chambre Mansardée côté Cour
   type: piece
-  parent: maison
+  parent: maison-2e
   carnet: https://todo.jaume-eric.com/objets/c638b5eb-33cc-4ec1-aac2-6ad8fb5ff480
 - id: maraichage
   nom: Maraîchage

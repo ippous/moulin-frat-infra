@@ -19,7 +19,7 @@
 | Centrale d'alarme Ajax ⚠️ `alarme-ajax` | securite | Ajax Systems | — | — |
 | Box internet ⚠️ `box-internet`<br/>📍 RDC, petite pièce sans nom entre la Penderie 1 et le salon, au pied de l'escalier (plan maison-rdc) | reseau | — | — | 192.168.1.1 |
 
-## Le Moulin Frat › Maison › Bureau Éric
+## Le Moulin Frat › Maison › 1er étage (maison) › Bureau Éric
 
 | Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |
 |---|---|---|---|---|

@@ -19,25 +19,28 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
     - [Atelier (Bergerie)](https://todo.jaume-eric.com/objets/4d3b4e92-3aeb-4424-9dc4-fd25c0308d2d) `ferme-atelier-bergerie`
     - [Atelier (Électrique)](https://todo.jaume-eric.com/objets/4c0a0208-43a3-4435-b402-c2b1df1b4bff) `ferme-atelier-electrique` — 1 équipement(s)
   - [Maison](https://todo.jaume-eric.com/objets/7bea609d-0082-490e-ab61-ecaa8dfbf84a) `maison` — 2 équipement(s)
+    - [RDC (maison)](https://todo.jaume-eric.com/objets/6b779188-e85b-46e5-be9f-14dc18cb8a81) `maison-rdc`
+      - [Entrée](https://todo.jaume-eric.com/objets/919eaf13-32df-464e-b5da-e19b7c4499f7) `maison-entree`
+      - [WC RDC](https://todo.jaume-eric.com/objets/0d29270c-d94a-4c52-a6c6-f6f164ac657d) `maison-wc-rdc`
+      - [Cuisine](https://todo.jaume-eric.com/objets/46d5555c-8f2c-4051-b43c-73fecb59a619) `maison-cuisine`
+      - [Dressing RDC](https://todo.jaume-eric.com/objets/37569205-496c-41ba-8f17-51dc42bfd94b) `maison-dressing-rdc`
+      - [Salle à Manger](https://todo.jaume-eric.com/objets/c14ce54a-1cef-4080-a69e-f304aa6d56f5) `maison-salle-a-manger`
+      - [Salon](https://todo.jaume-eric.com/objets/afee6c2c-2d86-468c-aaa4-9aab75742db0) `maison-salon`
+      - [Jardin d'Hiver](https://todo.jaume-eric.com/objets/9de24930-44ab-4b10-8e15-aba640e012a5) `maison-jardin-hiver`
+    - [1er étage (maison)](https://todo.jaume-eric.com/objets/fc8bfc32-e530-4cca-a51b-3513019b48fa) `maison-1er`
+      - [Notre Chambre](https://todo.jaume-eric.com/objets/3868b63d-9b01-4773-a4f8-3e739368bfee) `maison-notre-chambre`
+      - [Bureau Sylvain](https://todo.jaume-eric.com/objets/c0dd52e0-ca71-4923-858c-d2aa2e88aa2f) `maison-bureau-sylvain`
+      - [Bureau Éric](https://todo.jaume-eric.com/objets/f2815206-a1f2-437f-afb1-49720e469ad1) `maison-bureau-eric` — 6 équipement(s)
+      - [Chambre avec Salle d'eau](https://todo.jaume-eric.com/objets/fca51d56-d536-4aec-8aec-e94a3f15272f) `maison-chambre-salle-eau`
+      - [Salle de Bain](https://todo.jaume-eric.com/objets/0d20ef2b-a61d-4d41-9403-3f2f98fa6ec2) `maison-salle-de-bain`
+      - [Douche](https://todo.jaume-eric.com/objets/c73140f9-2985-4b0b-9e01-65f09ebe0d88) `maison-douche`
+      - [Dressing](https://todo.jaume-eric.com/objets/b7fea766-4520-4b75-be79-49055ef6aadc) `maison-dressing`
+      - [Grande Chambre](https://todo.jaume-eric.com/objets/0f7b590b-c897-465e-a55f-f238f920bcbc) `maison-grande-chambre`
+    - [2e étage (maison)](https://todo.jaume-eric.com/objets/c887db05-b4fe-4161-8f35-543c24aa7137) `maison-2e`
+      - [Chambre Mansardée côté Moulin](https://todo.jaume-eric.com/objets/47eea731-a8d8-4ba8-9435-53dd120e57ec) `maison-chambre-mansardee-moulin`
+      - [Chambre Mansardée côté Cour](https://todo.jaume-eric.com/objets/c638b5eb-33cc-4ec1-aac2-6ad8fb5ff480) `maison-chambre-mansardee-cour`
     - [Auvent](https://todo.jaume-eric.com/objets/38b170ac-5a5d-48dc-9e1d-b6b41c1aea8b) `maison-auvent`
-    - [Entrée](https://todo.jaume-eric.com/objets/919eaf13-32df-464e-b5da-e19b7c4499f7) `maison-entree`
-    - [WC RDC](https://todo.jaume-eric.com/objets/0d29270c-d94a-4c52-a6c6-f6f164ac657d) `maison-wc-rdc`
-    - [Cuisine](https://todo.jaume-eric.com/objets/46d5555c-8f2c-4051-b43c-73fecb59a619) `maison-cuisine`
-    - [Dressing RDC](https://todo.jaume-eric.com/objets/37569205-496c-41ba-8f17-51dc42bfd94b) `maison-dressing-rdc`
-    - [Salle à Manger](https://todo.jaume-eric.com/objets/c14ce54a-1cef-4080-a69e-f304aa6d56f5) `maison-salle-a-manger`
-    - [Salon](https://todo.jaume-eric.com/objets/afee6c2c-2d86-468c-aaa4-9aab75742db0) `maison-salon`
     - [Balcon](https://todo.jaume-eric.com/objets/d1bbea0e-a7b4-41e7-b2d6-152492fa1883) `maison-balcon`
-    - [Jardin d'Hiver](https://todo.jaume-eric.com/objets/9de24930-44ab-4b10-8e15-aba640e012a5) `maison-jardin-hiver`
-    - [Notre Chambre](https://todo.jaume-eric.com/objets/3868b63d-9b01-4773-a4f8-3e739368bfee) `maison-notre-chambre`
-    - [Bureau Sylvain](https://todo.jaume-eric.com/objets/c0dd52e0-ca71-4923-858c-d2aa2e88aa2f) `maison-bureau-sylvain`
-    - [Bureau Éric](https://todo.jaume-eric.com/objets/f2815206-a1f2-437f-afb1-49720e469ad1) `maison-bureau-eric` — 6 équipement(s)
-    - [Chambre avec Salle d'eau](https://todo.jaume-eric.com/objets/fca51d56-d536-4aec-8aec-e94a3f15272f) `maison-chambre-salle-eau`
-    - [Salle de Bain](https://todo.jaume-eric.com/objets/0d20ef2b-a61d-4d41-9403-3f2f98fa6ec2) `maison-salle-de-bain`
-    - [Douche](https://todo.jaume-eric.com/objets/c73140f9-2985-4b0b-9e01-65f09ebe0d88) `maison-douche`
-    - [Dressing](https://todo.jaume-eric.com/objets/b7fea766-4520-4b75-be79-49055ef6aadc) `maison-dressing`
-    - [Grande Chambre](https://todo.jaume-eric.com/objets/0f7b590b-c897-465e-a55f-f238f920bcbc) `maison-grande-chambre`
-    - [Chambre Mansardée côté Moulin](https://todo.jaume-eric.com/objets/47eea731-a8d8-4ba8-9435-53dd120e57ec) `maison-chambre-mansardee-moulin`
-    - [Chambre Mansardée côté Cour](https://todo.jaume-eric.com/objets/c638b5eb-33cc-4ec1-aac2-6ad8fb5ff480) `maison-chambre-mansardee-cour`
   - [Maraîchage](https://todo.jaume-eric.com/objets/2471f91d-00b1-45b7-aa54-95c00be8fd86) `maraichage`
     - [Maraîchage (cultures)](https://todo.jaume-eric.com/objets/6c922af3-6bed-45e4-a49b-ff9248c93a51) `maraichage-cultures`
     - [Arboriculture](https://todo.jaume-eric.com/objets/1fa91d25-ad99-4d80-8cba-c3b5ff69ddd0) `maraichage-arboriculture`
