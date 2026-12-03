@@ -114,7 +114,7 @@ zones:
 - id: maison-balcon
   nom: Balcon
   type: piece
-  parent: maison
+  parent: maison-rdc
   carnet: https://todo.jaume-eric.com/objets/d1bbea0e-a7b4-41e7-b2d6-152492fa1883
 - id: maison-jardin-hiver
   nom: Jardin d'Hiver

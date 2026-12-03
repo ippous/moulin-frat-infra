@@ -26,6 +26,7 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
       - [Dressing RDC](https://todo.jaume-eric.com/objets/37569205-496c-41ba-8f17-51dc42bfd94b) `maison-dressing-rdc`
       - [Salle à Manger](https://todo.jaume-eric.com/objets/c14ce54a-1cef-4080-a69e-f304aa6d56f5) `maison-salle-a-manger`
       - [Salon](https://todo.jaume-eric.com/objets/afee6c2c-2d86-468c-aaa4-9aab75742db0) `maison-salon`
+      - [Balcon](https://todo.jaume-eric.com/objets/d1bbea0e-a7b4-41e7-b2d6-152492fa1883) `maison-balcon`
       - [Jardin d'Hiver](https://todo.jaume-eric.com/objets/9de24930-44ab-4b10-8e15-aba640e012a5) `maison-jardin-hiver`
     - [1er étage (maison)](https://todo.jaume-eric.com/objets/fc8bfc32-e530-4cca-a51b-3513019b48fa) `maison-1er`
       - [Notre Chambre](https://todo.jaume-eric.com/objets/3868b63d-9b01-4773-a4f8-3e739368bfee) `maison-notre-chambre`
@@ -40,7 +41,6 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
       - [Chambre Mansardée côté Moulin](https://todo.jaume-eric.com/objets/47eea731-a8d8-4ba8-9435-53dd120e57ec) `maison-chambre-mansardee-moulin`
       - [Chambre Mansardée côté Cour](https://todo.jaume-eric.com/objets/c638b5eb-33cc-4ec1-aac2-6ad8fb5ff480) `maison-chambre-mansardee-cour`
     - [Auvent](https://todo.jaume-eric.com/objets/38b170ac-5a5d-48dc-9e1d-b6b41c1aea8b) `maison-auvent`
-    - [Balcon](https://todo.jaume-eric.com/objets/d1bbea0e-a7b4-41e7-b2d6-152492fa1883) `maison-balcon`
   - [Maraîchage](https://todo.jaume-eric.com/objets/2471f91d-00b1-45b7-aa54-95c00be8fd86) `maraichage`
     - [Maraîchage (cultures)](https://todo.jaume-eric.com/objets/6c922af3-6bed-45e4-a49b-ff9248c93a51) `maraichage-cultures`
     - [Arboriculture](https://todo.jaume-eric.com/objets/1fa91d25-ad99-4d80-8cba-c3b5ff69ddd0) `maraichage-arboriculture`
