@@ -41,6 +41,16 @@ zones_doc = load(zones_file)
 validate(zones_doc, "zones.schema.json", zones_file)
 zones = {z["id"]: z for z in zones_doc.get("zones", [])}
 
+parc_file = INV / "parcelles.yaml"
+parc_doc = load(parc_file)
+validate(parc_doc, "parcelles.schema.json", parc_file)
+parcelles = {p["idu"]: p for p in parc_doc.get("parcelles", [])}
+
+bat_file = INV / "batiments-cadastre.yaml"
+bat_doc = load(bat_file)
+validate(bat_doc, "batiments.schema.json", bat_file)
+batiments = bat_doc.get("batiments", [])
+
 reseau_file = INV / "reseau.yaml"
 reseau_doc = load(reseau_file)
 validate(reseau_doc, "reseau.schema.json", reseau_file)
@@ -76,6 +86,15 @@ for z in zones.values():
     if z.get("parent") and z["parent"] not in zones:
         errors.append(f"zone {z['id']} : parent inconnu « {z['parent']} »")
 
+for p in parcelles.values():
+    if p.get("zone") and p["zone"] not in zones:
+        errors.append(f"parcelle {p['idu']} : zone inconnue « {p['zone']} »")
+for b in batiments:
+    if b.get("zone") and b["zone"] not in zones:
+        errors.append(f"bâtiment IGN {b['gid']} : zone inconnue « {b['zone']} »")
+    if b.get("parcelle") and b["parcelle"] not in parcelles:
+        errors.append(f"bâtiment IGN {b['gid']} : parcelle hors projet « {b['parcelle']} »")
+
 for t in tableaux.values():
     if t["zone"] not in zones:
         errors.append(f"tableau {t['id']} : zone inconnue « {t['zone']} »")
@@ -106,8 +125,8 @@ for e in equipements.values():
 if errors:
     print("Inventaire invalide :", *errors, sep="\n  - ")
     sys.exit(1)
-print(f"OK : {len(zones)} zones, {len(tableaux)} tableaux, {len(circuits)} circuits, "
-      f"{len(equipements)} équipements.")
+print(f"OK : {len(zones)} zones, {len(parcelles)} parcelles, {len(batiments)} bâtiments IGN, "
+      f"{len(tableaux)} tableaux, {len(circuits)} circuits, {len(equipements)} équipements.")
 if "--check" in sys.argv:
     sys.exit(0)
 
@@ -146,6 +165,33 @@ if sans_zone:
     lines.append("\n## Sans zone\n")
     lines += [f"- {e['nom']} `{e['id']}`" for e in sans_zone]
 (DOCS / "inventaire.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+# domaine.md : arbre des zones (avec liens Carnet), parcelles, bâtiments IGN
+def tree(zid: str, depth: int, out: list):
+    z = zones[zid]
+    nom = f"[{z['nom']}]({z['carnet']})" if z.get("carnet") else z["nom"]
+    nb = sum(1 for e in equipements.values() if e.get("zone") == zid)
+    out.append(f"{'  ' * depth}- {nom} `{zid}`{flag(z)}" + (f" — {nb} équipement(s)" if nb else ""))
+    for c in (c for c in zones.values() if c.get("parent") == zid):
+        tree(c["id"], depth + 1, out)
+
+d = [HEADER, "# Domaine\n\nCarte des parcelles et bâtiments : [`geo/`](../geo/) "
+     "(GitHub affiche les fichiers .geojson sur une carte).\n\n## Lieux\n"]
+for root in (z for z in zones.values() if not z.get("parent")):
+    tree(root["id"], 0, d)
+total = sum(p.get("contenance_m2", 0) for p in parcelles.values())
+d.append(f"\n## Parcelles cadastrales — {len(parcelles)} parcelles, {total / 10000:.2f} ha\n")
+d.append("| Parcelle | Lieu-dit | Contenance | Zone | Bâtiments IGN |\n|---|---|---|---|---|")
+for p in sorted(parcelles.values(), key=lambda p: p["idu"]):
+    lien = f"[{p['section']} {p['numero']}]({p['carnet']})" if p.get("carnet") else f"{p['section']} {p['numero']}"
+    nb = sum(1 for b in batiments if b.get("parcelle") == p["idu"])
+    d.append(f"| {lien} | {p.get('lieu_dit','')} | {p.get('contenance_m2','?')} m² | {p.get('zone','—')} | {nb or ''} |")
+d.append("\n## Bâtiments du cadastre (IGN)\n\n| gid | Type | Emprise | Parcelle | Zone |\n|---|---|---|---|---|")
+for b in batiments:
+    par = (b.get("parcelle") or "hors projet")[-6:]
+    zone = zones[b["zone"]]["nom"] if b.get("zone") else "⚠️ à attribuer"
+    d.append(f"| {b['gid']} | {b['type']} | {b.get('surface_m2','?')} m² | {par} | {zone} |")
+(DOCS / "domaine.md").write_text("\n".join(d) + "\n", encoding="utf-8")
 
 # electrique.md (Mermaid : tableau → protection → circuit → équipements)
 m = ["```mermaid", "flowchart LR"]

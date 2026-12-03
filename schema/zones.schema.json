@@ -1,22 +1,50 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
-  "required": ["zones"],
+  "required": [
+    "zones"
+  ],
   "properties": {
     "zones": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "nom", "type"],
+        "required": [
+          "id",
+          "nom",
+          "type"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
-          "nom": {"type": "string"},
-          "type": {"enum": ["propriete", "batiment", "piece", "exterieur", "local-technique"]},
-          "parent": {"type": "string"},
-          "carnet": {"type": "string"},
-          "a_confirmer": {"type": "boolean"},
-          "notes": {"type": "string"}
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nom": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "propriete",
+              "batiment",
+              "piece",
+              "exterieur",
+              "local-technique",
+              "projet"
+            ]
+          },
+          "parent": {
+            "type": "string"
+          },
+          "carnet": {
+            "type": "string"
+          },
+          "a_confirmer": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string"
+          }
         }
       }
     }

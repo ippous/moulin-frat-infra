@@ -1,0 +1,65 @@
+# Bâtiments du Parcellaire Express IGN sur ou au contact des parcelles du Moulin.
+# gid = identifiant IGN. surface_m2 = emprise au sol approximative.
+# À faire : renseigner « zone » (id de zones.yaml) pour relier chaque emprise à un lieu Carnet.
+batiments:
+- gid: 3726559
+  type: Construction légère
+  surface_m2: 24
+  centre: [47.66576, 3.0366]
+  parcelle: 89352000ME0317
+  zone: null
+- gid: 2853739
+  type: Bâtiment en dur
+  surface_m2: 24
+  centre: [47.66605, 3.03665]
+  parcelle: 89352000MD0291
+  zone: null
+- gid: 2853765
+  type: Bâtiment en dur
+  surface_m2: 63
+  centre: [47.66594, 3.03662]
+  parcelle: 89352000MD0291
+  zone: null
+- gid: 2853785
+  type: Bâtiment en dur
+  surface_m2: 90
+  centre: [47.66608, 3.03693]
+  parcelle: null
+  zone: null
+  notes: Centre hors des 29 parcelles du projet (parcelle voisine ou limite) — à vérifier.
+- gid: 2853836
+  type: Bâtiment en dur
+  surface_m2: 89
+  centre: [47.66604, 3.03685]
+  parcelle: 89352000MD0291
+  zone: null
+- gid: 3726453
+  type: Construction légère
+  surface_m2: 196
+  centre: [47.66612, 3.03746]
+  parcelle: 89352000ME0316
+  zone: null
+- gid: 3726844
+  type: Bâtiment en dur
+  surface_m2: 30
+  centre: [47.66585, 3.03691]
+  parcelle: 89352000ME0120
+  zone: null
+- gid: 3726980
+  type: Bâtiment en dur
+  surface_m2: 32
+  centre: [47.66572, 3.03743]
+  parcelle: 89352000ME0316
+  zone: null
+- gid: 3727002
+  type: Bâtiment en dur
+  surface_m2: 116
+  centre: [47.66605, 3.03726]
+  parcelle: 89352000ME0316
+  zone: null
+- gid: 3727025
+  type: Bâtiment en dur
+  surface_m2: 177
+  centre: [47.66608, 3.03743]
+  parcelle: 89352000ME0316
+  zone: null

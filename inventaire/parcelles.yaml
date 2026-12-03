@@ -1,0 +1,178 @@
+# Parcelles du projet « Moulin Frat » de Cadastre Web (cadastre.jaume-eric.com).
+# Commune : Saint-Martin-des-Champs (INSEE 89352). Contenance : Parcellaire Express IGN.
+# Géométries : python tools/fetch_geo.py → geo/parcelles.geojson
+parcelles:
+- idu: 89352000MD0271
+  section: MD
+  numero: '0271'
+  lieu_dit: Champ d'Amour
+  contenance_m2: 27760
+  carnet: https://todo.jaume-eric.com/objets/04445761-a049-4b7e-9034-fff171c943d2
+- idu: 89352000MD0272
+  section: MD
+  numero: '0272'
+  lieu_dit: Les Maziolles
+  contenance_m2: 24512
+  carnet: https://todo.jaume-eric.com/objets/ea0b7246-a557-481e-986a-791a81f8b98e
+- idu: 89352000MD0286
+  section: MD
+  numero: 0286
+  lieu_dit: Prés du Moulin Brûlé
+  contenance_m2: 11900
+  carnet: https://todo.jaume-eric.com/objets/cae0999a-ab97-47d2-b7c0-8bef4a90452a
+- idu: 89352000MD0288
+  section: MD
+  numero: 0288
+  lieu_dit: Moulin Frat
+  contenance_m2: 10610
+  carnet: https://todo.jaume-eric.com/objets/6b73158c-a21f-4a82-b9d5-adfffbb4427d
+- idu: 89352000MD0289
+  section: MD
+  numero: 0289
+  lieu_dit: Moulin Frat
+  contenance_m2: 11982
+  carnet: https://todo.jaume-eric.com/objets/b7070815-7719-442e-ad0f-b71a7787f43c
+- idu: 89352000MD0291
+  section: MD
+  numero: 0291
+  lieu_dit: Moulin Frat
+  contenance_m2: 350
+  carnet: https://todo.jaume-eric.com/objets/d28cca9f-af26-42ff-ac0f-9540999a2f3c
+- idu: 89352000MD0292
+  section: MD
+  numero: 0292
+  lieu_dit: Moulin Frat
+  contenance_m2: 1190
+  carnet: https://todo.jaume-eric.com/objets/8ba1a30a-9816-463e-842e-83984bcdde2b
+- idu: 89352000MD0293
+  section: MD
+  numero: 0293
+  lieu_dit: Moulin Frat
+  contenance_m2: 11660
+  carnet: https://todo.jaume-eric.com/objets/ebb5e74b-5269-4f51-8af0-55a471e51b6f
+- idu: 89352000MD0489
+  section: MD
+  numero: 0489
+  lieu_dit: Moulin Frat
+  contenance_m2: 20095
+  carnet: https://todo.jaume-eric.com/objets/cf99373a-4ca8-46e3-b300-0e24d391b1bf
+- idu: 89352000MD0490
+  section: MD
+  numero: 0490
+  lieu_dit: Moulin Frat
+  contenance_m2: 500
+  carnet: https://todo.jaume-eric.com/objets/811b9297-2545-4007-9995-d9114f4bbdd1
+- idu: 89352000MD0508
+  section: MD
+  numero: 0508
+  lieu_dit: Prés du Moulin Brûlé
+  contenance_m2: 5269
+  carnet: https://todo.jaume-eric.com/objets/aa998a2a-bee0-4679-af54-69008c14a3d0
+- idu: 89352000MD0509
+  section: MD
+  numero: 0509
+  lieu_dit: Prés du Moulin Brûlé
+  contenance_m2: 1301
+  carnet: https://todo.jaume-eric.com/objets/2f737ac3-bf6f-4a1c-8909-8edc51aa5a20
+- idu: 89352000MD0510
+  section: MD
+  numero: '0510'
+  lieu_dit: Moulin Frat
+  contenance_m2: 4982
+  carnet: https://todo.jaume-eric.com/objets/0d0bc625-c069-41b7-bb4e-b5a7b21d9a18
+- idu: 89352000MD0511
+  section: MD
+  numero: '0511'
+  lieu_dit: Moulin Frat
+  contenance_m2: 1278
+  carnet: https://todo.jaume-eric.com/objets/b030c401-dc4e-497b-9621-7b465d65e43b
+- idu: 89352000MD0536
+  section: MD
+  numero: '0536'
+  lieu_dit: Moulin Frat
+  contenance_m2: 844
+  carnet: https://todo.jaume-eric.com/objets/50092bc4-6ab4-4a46-a8f0-72471570dd55
+- idu: 89352000MD0565
+  section: MD
+  numero: '0565'
+  lieu_dit: Prés du Moulin Brûlé
+  contenance_m2: 592
+  carnet: https://todo.jaume-eric.com/objets/96abf681-5f10-4996-b941-c1de6c98c406
+- idu: 89352000MD0566
+  section: MD
+  numero: '0566'
+  lieu_dit: Moulin Frat
+  contenance_m2: 717
+  carnet: https://todo.jaume-eric.com/objets/94a8134c-f254-48d4-9f78-1567b535bab5
+- idu: 89352000ME0120
+  section: ME
+  numero: '0120'
+  lieu_dit: Moulin Frat
+  contenance_m2: 580
+  carnet: https://todo.jaume-eric.com/objets/08d0b0ae-c138-41f6-9cf5-5cd769c35464
+- idu: 89352000ME0195
+  section: ME
+  numero: 0195
+  lieu_dit: Moulin Frat
+  contenance_m2: 1820
+  carnet: https://todo.jaume-eric.com/objets/a5b47a0b-d618-4878-84e6-a7382385d09c
+- idu: 89352000ME0196
+  section: ME
+  numero: 0196
+  lieu_dit: Moulin Frat
+  contenance_m2: 80
+  carnet: https://todo.jaume-eric.com/objets/482e8d1b-331b-4b22-96a3-063b8321b5d6
+- idu: 89352000ME0237
+  section: ME
+  numero: '0237'
+  lieu_dit: Moulin Frat
+  contenance_m2: 68
+  carnet: https://todo.jaume-eric.com/objets/979612c6-db84-4afc-973f-f354555d4eb9
+- idu: 89352000ME0252
+  section: ME
+  numero: '0252'
+  lieu_dit: Champ du Moulin
+  contenance_m2: 14441
+  carnet: https://todo.jaume-eric.com/objets/d6b9cc04-7ea5-4d43-a79e-656c5df612f3
+- idu: 89352000ME0271
+  section: ME
+  numero: '0271'
+  lieu_dit: Le Grand Pré
+  contenance_m2: 3799
+  carnet: https://todo.jaume-eric.com/objets/1aa00954-5d24-4d64-ae21-82cfcd07a4d0
+- idu: 89352000ME0282
+  section: ME
+  numero: 0282
+  lieu_dit: Champ du Moulin
+  contenance_m2: 20000
+  carnet: https://todo.jaume-eric.com/objets/8aee257b-169b-4cc8-a341-e0d8f44cc3a1
+- idu: 89352000ME0283
+  section: ME
+  numero: 0283
+  lieu_dit: Champ du Moulin
+  contenance_m2: 25370
+  carnet: https://todo.jaume-eric.com/objets/2f77941f-9e51-4747-86fc-141841a24e8e
+- idu: 89352000ME0307
+  section: ME
+  numero: '0307'
+  lieu_dit: Le Grand Pré
+  contenance_m2: 1088
+  carnet: https://todo.jaume-eric.com/objets/ad7929c1-fe9b-4d80-8ed6-c638265f2fc3
+- idu: 89352000ME0309
+  section: ME
+  numero: 0309
+  lieu_dit: Le Grand Pré
+  contenance_m2: 293
+  carnet: https://todo.jaume-eric.com/objets/732f4369-37db-41fb-a306-f93033b55a71
+- idu: 89352000ME0316
+  section: ME
+  numero: '0316'
+  lieu_dit: Moulin Frat
+  contenance_m2: 2211
+  carnet: https://todo.jaume-eric.com/objets/f35027ab-bc38-412a-a9f3-88f2fd9d710b
+- idu: 89352000ME0317
+  section: ME
+  numero: '0317'
+  lieu_dit: Le Grand Pré
+  contenance_m2: 2793
+  carnet: https://todo.jaume-eric.com/objets/ea794fe7-e4fa-4b79-9448-81836a4bf9ca

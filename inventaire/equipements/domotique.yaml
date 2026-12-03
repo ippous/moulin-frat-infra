@@ -4,7 +4,7 @@ equipements:
     categorie: domotique
     fabricant: GCE Electronics
     modele: IPX800
-    zone: ferme
+    zone: maison
     a_confirmer: true
     reseau:
       reseau: lan
@@ -15,7 +15,7 @@ equipements:
     nom: Centrale d'alarme Ajax
     categorie: securite
     fabricant: Ajax Systems
-    zone: ferme
+    zone: maison
     a_confirmer: true
     communication:
       secret: "gestionnaire de mots de passe > Moulin > Alarme"

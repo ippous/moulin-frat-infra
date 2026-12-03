@@ -1,42 +1,268 @@
-# Arborescence des lieux du Moulin Frat.
-# parent: id d'une autre zone (vide pour la racine).
+# Arborescence des lieux — calquée sur l'arbre « Le Moulin Frat » de Carnet.
+# Les 29 parcelles cadastrales sont dans parcelles.yaml (sous la zone « patures » dans Carnet).
+# Pour ajouter un lieu : le créer d'abord dans Carnet, puis reporter ici son URL.
 zones:
-  - id: moulin-frat
-    nom: Le Moulin Frat
-    type: propriete
-
-  - id: ferme
-    nom: La ferme (maison)
-    type: batiment
-    parent: moulin-frat
-
-  - id: annexe
-    nom: Annexe
-    type: batiment
-    parent: moulin-frat
-
-  - id: salle-sport
-    nom: Salle de sport
-    type: piece
-    parent: annexe
-
-  - id: pool-house
-    nom: PoolHouse
-    type: piece
-    parent: annexe
-
-  - id: carriere
-    nom: Carrière
-    type: exterieur
-    parent: moulin-frat
-
-  - id: patures
-    nom: Pâtures et prairies
-    type: exterieur
-    parent: moulin-frat
-
-  - id: pompage
-    nom: Local / point de pompage
-    type: exterieur
-    parent: moulin-frat
-    a_confirmer: true
+- id: moulin-frat
+  nom: Le Moulin Frat
+  type: propriete
+  carnet: https://todo.jaume-eric.com/objets/37402654-45a7-4e70-8a5b-490fe2618df8
+- id: ferme
+  nom: Ferme
+  type: batiment
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/3393e320-08cf-4138-b2f6-b1b7620676c4
+- id: ferme-hangar
+  nom: Hangar
+  type: batiment
+  parent: ferme
+  carnet: https://todo.jaume-eric.com/objets/097b8174-0e99-49aa-abd2-ca16eb78d654
+- id: ferme-maison
+  nom: Maison (ferme)
+  type: batiment
+  parent: ferme
+  carnet: https://todo.jaume-eric.com/objets/1b635fcc-fafb-456b-a0b1-97ce7f630b9b
+- id: ferme-escalier-salle-des-fetes
+  nom: Escalier Salle des Fêtes
+  type: piece
+  parent: ferme-maison
+  carnet: https://todo.jaume-eric.com/objets/f031a564-7cb0-4985-b3a1-217ab02b89a2
+- id: ferme-escalier-sellerie
+  nom: Escalier Sellerie Attelage
+  type: piece
+  parent: ferme-maison
+  carnet: https://todo.jaume-eric.com/objets/6c7a229b-f82d-4755-a1c5-0f2911b7beb2
+- id: ferme-sellerie
+  nom: Sellerie Attelage
+  type: piece
+  parent: ferme-maison
+  carnet: https://todo.jaume-eric.com/objets/17aae322-9264-4caf-822d-be32f589c623
+- id: ferme-ecurie
+  nom: Écurie
+  type: batiment
+  parent: ferme
+  carnet: https://todo.jaume-eric.com/objets/d5d60feb-bb3d-4522-b7a5-46c91e18b587
+- id: ferme-atelier-bergerie
+  nom: Atelier (Bergerie)
+  type: batiment
+  parent: ferme
+  carnet: https://todo.jaume-eric.com/objets/4d3b4e92-3aeb-4424-9dc4-fd25c0308d2d
+- id: ferme-atelier-electrique
+  nom: Atelier (Électrique)
+  type: batiment
+  parent: ferme
+  carnet: https://todo.jaume-eric.com/objets/4c0a0208-43a3-4435-b402-c2b1df1b4bff
+- id: maison
+  nom: Maison
+  type: batiment
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/7bea609d-0082-490e-ab61-ecaa8dfbf84a
+- id: maison-auvent
+  nom: Auvent
+  type: exterieur
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/38b170ac-5a5d-48dc-9e1d-b6b41c1aea8b
+- id: maison-entree
+  nom: Entrée
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/919eaf13-32df-464e-b5da-e19b7c4499f7
+- id: maison-wc-rdc
+  nom: WC RDC
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/0d29270c-d94a-4c52-a6c6-f6f164ac657d
+- id: maison-cuisine
+  nom: Cuisine
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/46d5555c-8f2c-4051-b43c-73fecb59a619
+- id: maison-dressing-rdc
+  nom: Dressing RDC
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/37569205-496c-41ba-8f17-51dc42bfd94b
+- id: maison-salle-a-manger
+  nom: Salle à Manger
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/c14ce54a-1cef-4080-a69e-f304aa6d56f5
+- id: maison-salon
+  nom: Salon
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/afee6c2c-2d86-468c-aaa4-9aab75742db0
+- id: maison-balcon
+  nom: Balcon
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/d1bbea0e-a7b4-41e7-b2d6-152492fa1883
+- id: maison-jardin-hiver
+  nom: Jardin d'Hiver
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/9de24930-44ab-4b10-8e15-aba640e012a5
+- id: maison-notre-chambre
+  nom: Notre Chambre
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/3868b63d-9b01-4773-a4f8-3e739368bfee
+- id: maison-bureau-sylvain
+  nom: Bureau Sylvain
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/c0dd52e0-ca71-4923-858c-d2aa2e88aa2f
+- id: maison-bureau-eric
+  nom: Bureau Éric
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/f2815206-a1f2-437f-afb1-49720e469ad1
+- id: maison-chambre-salle-eau
+  nom: Chambre avec Salle d'eau
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/fca51d56-d536-4aec-8aec-e94a3f15272f
+- id: maison-salle-de-bain
+  nom: Salle de Bain
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/0d20ef2b-a61d-4d41-9403-3f2f98fa6ec2
+- id: maison-douche
+  nom: Douche
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/c73140f9-2985-4b0b-9e01-65f09ebe0d88
+- id: maison-dressing
+  nom: Dressing
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/b7fea766-4520-4b75-be79-49055ef6aadc
+- id: maison-grande-chambre
+  nom: Grande Chambre
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/0f7b590b-c897-465e-a55f-f238f920bcbc
+- id: maison-chambre-mansardee-moulin
+  nom: Chambre Mansardée côté Moulin
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/47eea731-a8d8-4ba8-9435-53dd120e57ec
+- id: maison-chambre-mansardee-cour
+  nom: Chambre Mansardée côté Cour
+  type: piece
+  parent: maison
+  carnet: https://todo.jaume-eric.com/objets/c638b5eb-33cc-4ec1-aac2-6ad8fb5ff480
+- id: maraichage
+  nom: Maraîchage
+  type: projet
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/2471f91d-00b1-45b7-aa54-95c00be8fd86
+- id: maraichage-cultures
+  nom: Maraîchage (cultures)
+  type: exterieur
+  parent: maraichage
+  carnet: https://todo.jaume-eric.com/objets/6c922af3-6bed-45e4-a49b-ff9248c93a51
+- id: maraichage-arboriculture
+  nom: Arboriculture
+  type: exterieur
+  parent: maraichage
+  carnet: https://todo.jaume-eric.com/objets/1fa91d25-ad99-4d80-8cba-c3b5ff69ddd0
+- id: maraichage-abri-vente
+  nom: Abri vente à emporter
+  type: batiment
+  parent: maraichage
+  carnet: https://todo.jaume-eric.com/objets/a3efc43a-bc9d-4143-af29-d5bb57a0fe2f
+- id: maraichage-citernes
+  nom: Citernes souples
+  type: exterieur
+  parent: maraichage
+  carnet: https://todo.jaume-eric.com/objets/8737d82e-54af-4429-b05d-16294d1a1768
+- id: local-technique-pompage
+  nom: Local technique pompage
+  type: local-technique
+  parent: maraichage
+  carnet: https://todo.jaume-eric.com/objets/86a97243-e4e3-40d1-ab07-70f23a91f0bc
+- id: maraichage-portail
+  nom: Portail (maraîchage)
+  type: exterieur
+  parent: maraichage
+  carnet: https://todo.jaume-eric.com/objets/ea594531-ce2e-41e5-b3d9-1c28b0fac419
+- id: carriere
+  nom: Carrière
+  type: exterieur
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/ff989cdc-2a31-4b86-9ac1-f8336be7f192
+- id: patures
+  nom: Pâtures
+  type: exterieur
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/7aa5f12c-0cc8-4daf-9053-cdee65099413
+- id: annexe
+  nom: Annexe
+  type: batiment
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/8b25c5ff-2381-4564-b5e8-ab8335143f5b
+- id: annexe-maison-carriere
+  nom: Maison Carrière
+  type: batiment
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/e807218d-d75c-48c4-87e9-cc780565b07a
+- id: annexe-moulin
+  nom: Moulin
+  type: batiment
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/8bee4ddd-0323-4aa7-8f5e-eaa595a12473
+- id: annexe-salle-sport
+  nom: Salle de sport
+  type: piece
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/8735d00d-b548-43a0-bd28-6f2ce59ec2ff
+- id: annexe-pool-house
+  nom: PoolHouse
+  type: piece
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/2173aee0-64c6-4c1e-83c4-2a03dbbac1c3
+- id: annexe-abri-voiture
+  nom: Abri voiture
+  type: batiment
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/5aa003a7-1dff-4cae-8813-559c0f9fecf0
+- id: annexe-local-poubelle
+  nom: Local Poubelle
+  type: local-technique
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/1d3c2987-599e-485e-8308-2c1a54a84d18
+- id: annexe-vestiaire
+  nom: Vestiaire
+  type: piece
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/f249b1cf-e6a3-4fcb-9c74-5768da295a88
+- id: annexe-pergola
+  nom: Pergola
+  type: exterieur
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/38e6d698-c037-4116-8ff8-9848b33eccc1
+- id: annexe-terrasse
+  nom: Terrasse
+  type: exterieur
+  parent: annexe
+  carnet: https://todo.jaume-eric.com/objets/223ff367-ab6e-43f7-8ee8-d0c9d02cc0dc
+- id: pont
+  nom: Pont
+  type: exterieur
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/a48e7269-df23-4e64-aac3-9ae2a63a77bc
+- id: pont-portail
+  nom: Portail (pont)
+  type: exterieur
+  parent: pont
+  carnet: https://todo.jaume-eric.com/objets/2114f129-ac58-4889-856d-ff85d043b7d1
+- id: portail
+  nom: Portail
+  type: exterieur
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/1c8853fa-1933-4481-aea2-ee92eba84afd
+- id: turbine
+  nom: Turbine
+  type: local-technique
+  parent: moulin-frat
+  carnet: https://todo.jaume-eric.com/objets/f6cebf9b-14a9-4c2a-80dc-b28034640780

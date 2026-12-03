@@ -1,24 +1,24 @@
 # Exemple de tableau électrique — à compléter sur place.
-id: td-ferme
-nom: Tableau principal — la ferme
-zone: ferme
+id: td-maison
+nom: Tableau principal — maison
+zone: maison
 alimente_par: null          # id du circuit amont pour un tableau divisionnaire
 a_confirmer: true
 protections:
-  - id: td-ferme-ag
+  - id: td-maison-ag
     type: interrupteur-differentiel
     calibre_a: 40
     sensibilite_ma: 30
     circuits:
-      - id: td-ferme-c01
+      - id: td-maison-c01
         libelle: Éclairage RDC
         calibre_a: 10
         section_mm2: 1.5
-      - id: td-ferme-c02
+      - id: td-maison-c02
         libelle: Prises séjour
         calibre_a: 16
         section_mm2: 2.5
-      - id: td-ferme-c03
+      - id: td-maison-c03
         libelle: Départ annexe / pompage
         calibre_a: 20
         section_mm2: 6

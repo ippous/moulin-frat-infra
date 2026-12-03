@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "batiments"
+  ],
+  "properties": {
+    "batiments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "gid",
+          "type"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "gid": {
+            "type": "integer"
+          },
+          "type": {
+            "type": "string"
+          },
+          "surface_m2": {
+            "type": "number"
+          },
+          "centre": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "parcelle": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "zone": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

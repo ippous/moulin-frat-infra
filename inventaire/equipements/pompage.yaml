@@ -2,10 +2,10 @@ equipements:
   - id: irricall-gsm
     nom: Module de commande de pompage IRRICALL GSM
     categorie: automate
-    zone: pompage
+    zone: local-technique-pompage
     fabricant: Anjou Automation
     modele: IRRICALL GSM
-    circuit: td-ferme-c03
+    circuit: td-maison-c03
     a_confirmer: true
     documentation:
       - Manuel utilisateur v2.1 (10/05/2017)
@@ -19,11 +19,11 @@ equipements:
   - id: pompe-1
     nom: Pompe 1
     categorie: pompe
-    zone: pompage
+    zone: local-technique-pompage
     a_confirmer: true
 
   - id: pompe-2
     nom: Pompe 2
     categorie: pompe
-    zone: pompage
+    zone: local-technique-pompage
     a_confirmer: true
