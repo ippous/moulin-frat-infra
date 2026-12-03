@@ -31,10 +31,10 @@ batiments:
         pieces:
           - { nom: Palier }
           - { nom: Couloir }
-          - { nom: Bureau }
-          - { nom: Chambre 1 }
+          - { nom: Bureau, zone: maison-bureau-sylvain }
+          - { nom: Chambre 1, zone: maison-notre-chambre }
           - { nom: Chambre 2 }
-          - { nom: Chambre 3 }
+          - { nom: Chambre 3, zone: maison-bureau-eric, notes: "Chambre sur le plan, utilisée comme bureau" }
           - { nom: Chambre 4 }
           - { nom: Dressing 1 }
           - { nom: Dressing 2 }

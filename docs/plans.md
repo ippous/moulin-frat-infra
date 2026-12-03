@@ -47,10 +47,10 @@
 |---|---|---|
 | Palier | — |  |
 | Couloir | — |  |
-| Bureau | — |  |
-| Chambre 1 | — |  |
+| Bureau | [Bureau Sylvain](https://todo.jaume-eric.com/objets/c0dd52e0-ca71-4923-858c-d2aa2e88aa2f) |  |
+| Chambre 1 | [Notre Chambre](https://todo.jaume-eric.com/objets/3868b63d-9b01-4773-a4f8-3e739368bfee) |  |
 | Chambre 2 | — |  |
-| Chambre 3 | — |  |
+| Chambre 3 | [Bureau Éric](https://todo.jaume-eric.com/objets/f2815206-a1f2-437f-afb1-49720e469ad1) | Chambre sur le plan, utilisée comme bureau |
 | Chambre 4 | — |  |
 | Dressing 1 | — |  |
 | Dressing 2 | — |  |
