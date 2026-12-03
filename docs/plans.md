@@ -28,9 +28,9 @@
 | Cuisine | [Cuisine](https://todo.jaume-eric.com/objets/46d5555c-8f2c-4051-b43c-73fecb59a619) ⚠️ |  |
 | Toilettes 1 | [WC RDC](https://todo.jaume-eric.com/objets/0d29270c-d94a-4c52-a6c6-f6f164ac657d) ⚠️ |  |
 | Penderie 1 | [Dressing RDC](https://todo.jaume-eric.com/objets/37569205-496c-41ba-8f17-51dc42bfd94b) ⚠️ |  |
-| Salon/Séjour 1 | — |  |
-| Salon/Séjour 2 | — |  |
-| Bibliothèque | — |  |
+| Salon/Séjour 1 | [Salle à Manger](https://todo.jaume-eric.com/objets/c14ce54a-1cef-4080-a69e-f304aa6d56f5) |  |
+| Salon/Séjour 2 | [Salon](https://todo.jaume-eric.com/objets/afee6c2c-2d86-468c-aaa4-9aab75742db0) |  |
+| Bibliothèque | [Jardin d'Hiver](https://todo.jaume-eric.com/objets/9de24930-44ab-4b10-8e15-aba640e012a5) |  |
 | Débarras 1 | — |  |
 | Débarras 2 | — |  |
 | Escalier accès 1er étage 1 | — |  |

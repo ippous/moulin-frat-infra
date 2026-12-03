@@ -16,9 +16,9 @@ batiments:
           - { nom: Cuisine, zone: maison-cuisine, a_confirmer: true }
           - { nom: Toilettes 1, zone: maison-wc-rdc, a_confirmer: true }
           - { nom: Penderie 1, zone: maison-dressing-rdc, a_confirmer: true }
-          - { nom: Salon/Séjour 1 }
-          - { nom: Salon/Séjour 2 }
-          - { nom: Bibliothèque }
+          - { nom: Salon/Séjour 1, zone: maison-salle-a-manger }
+          - { nom: Salon/Séjour 2, zone: maison-salon }
+          - { nom: Bibliothèque, zone: maison-jardin-hiver }
           - { nom: Débarras 1 }
           - { nom: Débarras 2 }
           - { nom: Escalier accès 1er étage 1 }
