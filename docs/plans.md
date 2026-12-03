@@ -152,7 +152,7 @@ Pas encore dans Carnet.
 | Chambre | — |  |
 | Pièce | — |  |
 | Sellerie | [Sellerie Attelage](https://todo.jaume-eric.com/objets/17aae322-9264-4caf-822d-be32f589c623) ⚠️ |  |
-| Local 1 | — |  |
+| Local 1 | [Atelier (Électrique)](https://todo.jaume-eric.com/objets/4c0a0208-43a3-4435-b402-c2b1df1b4bff) |  |
 | Auvent | — |  |
 
 ### 1er étage

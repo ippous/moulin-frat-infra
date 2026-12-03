@@ -111,7 +111,7 @@ batiments:
           - { nom: Chambre }
           - { nom: Pièce }
           - { nom: Sellerie, zone: ferme-sellerie, a_confirmer: true }
-          - { nom: Local 1 }
+          - { nom: Local 1, zone: ferme-atelier-electrique }
           - { nom: Auvent }
       - niveau: 1er étage
         image: plans/ferme/grenier-1.png
