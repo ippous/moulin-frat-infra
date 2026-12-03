@@ -120,6 +120,7 @@ batiments:
 
   - id: plan-ferme-dependances
     nom: Ferme — grange, écurie, hangar
+    notes: "À l'étage, les greniers 2 et 3 couvrent l'atelier (ancienne grange) et les boxes de l'écurie."
     niveaux:
       - niveau: RDC
         image: plans/ferme/grange-ecurie-hangar.png
@@ -131,5 +132,5 @@ batiments:
       - niveau: 1er étage
         image: plans/ferme/greniers-2-3.png
         pieces:
-          - { nom: Grenier 2 }
-          - { nom: Grenier 3 }
+          - { nom: Grenier 2, notes: "Grenier au-dessus de l'atelier (grange) ou des boxes (écurie)" }
+          - { nom: Grenier 3, notes: "Grenier au-dessus de l'atelier (grange) ou des boxes (écurie)" }

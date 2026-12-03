@@ -165,6 +165,8 @@ Pas encore dans Carnet.
 
 ## Ferme — grange, écurie, hangar — lieu Carnet : *à définir*
 
+À l'étage, les greniers 2 et 3 couvrent l'atelier (ancienne grange) et les boxes de l'écurie.
+
 
 ### RDC
 
@@ -183,5 +185,5 @@ Pas encore dans Carnet.
 
 | Pièce (plan) | Lieu Carnet | Notes |
 |---|---|---|
-| Grenier 2 | — |  |
-| Grenier 3 | — |  |
+| Grenier 2 | — | Grenier au-dessus de l'atelier (grange) ou des boxes (écurie) |
+| Grenier 3 | — | Grenier au-dessus de l'atelier (grange) ou des boxes (écurie) |
