@@ -215,6 +215,8 @@ for pb in plans:
     z = zones.get(pb.get("zone"))
     lien = f" — lieu Carnet : [{z['nom']}]({z['carnet']}){flag(pb)}" if z else " — lieu Carnet : *à définir*"
     pl.append(f"\n## {pb['nom']}{lien}\n")
+    if pb.get("notes"):
+        pl.append(f"{pb['notes']}\n")
     for nv in pb["niveaux"]:
         pl.append(f"\n### {nv['niveau']}\n")
         if nv.get("image"):

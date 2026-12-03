@@ -71,13 +71,15 @@
 | Pièce (plan) | Lieu Carnet | Notes |
 |---|---|---|
 | Pièce palière | — |  |
-| Pièce 1 | — | Chambre mansardée côté Moulin ou côté Cour ? |
-| Pièce 2 | — | Chambre mansardée côté Moulin ou côté Cour ? |
+| Pièce 1 | [Chambre Mansardée côté Cour](https://todo.jaume-eric.com/objets/c638b5eb-33cc-4ec1-aac2-6ad8fb5ff480) |  |
+| Pièce 2 | [Chambre Mansardée côté Moulin](https://todo.jaume-eric.com/objets/47eea731-a8d8-4ba8-9435-53dd120e57ec) |  |
 | Local lavabo | — |  |
 | Combles 1 | — |  |
 | Combles 2 | — |  |
 
 ## Moulin — atelier et local 1 — lieu Carnet : *à définir*
+
+Sans rapport avec les ateliers Bergerie / Électrique de la ferme ; pas encore dans Carnet.
 
 
 ### RDC
@@ -100,6 +102,8 @@
 
 ## Moulin — hangar — lieu Carnet : *à définir*
 
+Distinct du hangar de la ferme ; pas encore dans Carnet.
+
 
 ### RDC
 
@@ -110,6 +114,8 @@
 | Hangar | — |  |
 
 ## Moulin — locaux 2 et 3 — lieu Carnet : *à définir*
+
+Pas encore dans Carnet.
 
 
 ### RDC
@@ -155,7 +161,7 @@
 
 | Pièce (plan) | Lieu Carnet | Notes |
 |---|---|---|
-| Grenier 1 | — | Salle des fêtes ? (escalier extérieur) |
+| Grenier 1 | — | Salle des fêtes — accès par l'Escalier Salle des Fêtes (Carnet) ; pas encore d'objet Carnet pour la salle elle-même |
 
 ## Ferme — grange, écurie, hangar — lieu Carnet : *à définir*
 

@@ -51,14 +51,15 @@ batiments:
         image: plans/moulin/maison-2e.png
         pieces:
           - { nom: Pièce palière }
-          - { nom: Pièce 1, notes: "Chambre mansardée côté Moulin ou côté Cour ?" }
-          - { nom: Pièce 2, notes: "Chambre mansardée côté Moulin ou côté Cour ?" }
+          - { nom: Pièce 1, zone: maison-chambre-mansardee-cour }
+          - { nom: Pièce 2, zone: maison-chambre-mansardee-moulin }
           - { nom: Local lavabo }
           - { nom: Combles 1 }
           - { nom: Combles 2 }
 
   - id: plan-moulin-atelier
     nom: Moulin — atelier et local 1
+    notes: Sans rapport avec les ateliers Bergerie / Électrique de la ferme ; pas encore dans Carnet.
     niveaux:
       - niveau: RDC
         image: plans/moulin/atelier-local1-rdc.png
@@ -73,6 +74,7 @@ batiments:
 
   - id: plan-moulin-hangar
     nom: Moulin — hangar
+    notes: Distinct du hangar de la ferme ; pas encore dans Carnet.
     niveaux:
       - niveau: RDC
         image: plans/moulin/hangar.png
@@ -81,6 +83,7 @@ batiments:
 
   - id: plan-moulin-locaux
     nom: Moulin — locaux 2 et 3
+    notes: Pas encore dans Carnet.
     niveaux:
       - niveau: RDC
         image: plans/moulin/locaux-2-3-rdc.png
@@ -113,7 +116,7 @@ batiments:
       - niveau: 1er étage
         image: plans/ferme/grenier-1.png
         pieces:
-          - { nom: Grenier 1, notes: "Salle des fêtes ? (escalier extérieur)" }
+          - { nom: Grenier 1, notes: "Salle des fêtes — accès par l'Escalier Salle des Fêtes (Carnet) ; pas encore d'objet Carnet pour la salle elle-même" }
 
   - id: plan-ferme-dependances
     nom: Ferme — grange, écurie, hangar
