@@ -122,6 +122,9 @@ for e in equipements.values():
         errors.append(f"équipement {e['id']} : zone inconnue « {e['zone']} »")
     if e.get("circuit") and e["circuit"] not in circuits:
         errors.append(f"équipement {e['id']} : circuit inconnu « {e['circuit']} »")
+    for dz in e.get("dessert", []):
+        if dz not in zones:
+            errors.append(f"équipement {e['id']} : zone desservie inconnue « {dz} »")
     for l in e.get("liaisons", []):
         if l not in equipements:
             errors.append(f"équipement {e['id']} : liaison vers équipement inconnu « {l} »")
@@ -238,6 +241,7 @@ if tech:
 
 # electrique.md (Mermaid : tableau → protection → circuit → équipements)
 m = ["```mermaid", "flowchart LR"]
+m_liens: set[str] = set()
 for t in tableaux.values():
     m.append(f'  {mid(t["id"])}[["{t["nom"]}{flag(t)}"]]')
     if t.get("alimente_par"):
@@ -255,6 +259,14 @@ for e in equipements.values():
     if e.get("circuit"):
         m.append(f'  {mid(e["id"])}["{e["nom"]}{flag(e)}"]')
         m.append(f"  {mid(e['circuit'])} --> {mid(e['id'])}")
+    prev = mid(e["id"])
+    for dz in e.get("dessert", []):  # trajet ordonné : pompe → zone 1 → zone 2…
+        m.append(f'  z_{mid(dz)}(["{zones[dz]["nom"]}"])')
+        lien = f"{prev} == eau ==> z_{mid(dz)}"
+        if lien not in m_liens:
+            m_liens.add(lien)
+            m.append("  " + lien)
+        prev = f"z_{mid(dz)}"
     for l in e.get("liaisons", []):
         m.append(f'  {mid(l)}["{equipements[l]["nom"]}{flag(equipements[l])}"]')
         m.append(f"  {mid(e['id'])} -.-> {mid(l)}")

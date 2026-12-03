@@ -1,11 +1,15 @@
+# 3 pompes sous le moulin :
+#  - 2 pompes d'arrosage : remplissent les citernes de la parcelle maraîchage en passant par
+#    le local technique pompage ; commandes (IRRICALL) dans l'atelier électrique ;
+#  - 1 pompe pour la clairière : commandée par le tableau sous le hangar de la ferme.
 equipements:
   - id: irricall-gsm
     nom: Module de commande de pompage IRRICALL GSM
     categorie: automate
-    zone: local-technique-pompage
+    zone: ferme-atelier-electrique
+    emplacement: Dans les commandes des pompes d'arrosage
     fabricant: Anjou Automation
     modele: IRRICALL GSM
-    circuit: td-maison-c03
     a_confirmer: true
     documentation:
       - Manuel utilisateur v2.1 (10/05/2017)
@@ -13,20 +17,26 @@ equipements:
     communication:
       type: gsm
       secret: "gestionnaire de mots de passe > Moulin > IRRICALL (n° SIM, codes)"
-    liaisons: [pompe-1, pompe-2]
+    liaisons: [pompe-arrosage-1, pompe-arrosage-2]
     notes: Piloté par SMS ; application Android en développement (dépôt ippous/irricall).
 
-  - id: pompe-1
-    nom: Pompe 1
+  - id: pompe-arrosage-1
+    nom: Pompe d'arrosage 1
     categorie: pompe
-    zone: local-technique-pompage
-    a_confirmer: true
+    zone: annexe-moulin
+    emplacement: Sous le moulin
+    circuit: td-pompes-arrosage-c01
+    dessert: [local-technique-pompage, maraichage-citernes]
+    notes: Remplit les citernes de la parcelle maraîchage en passant par le local technique pompage.
 
-  - id: pompe-2
-    nom: Pompe 2
+  - id: pompe-arrosage-2
+    nom: Pompe d'arrosage 2
     categorie: pompe
-    zone: local-technique-pompage
-    a_confirmer: true
+    zone: annexe-moulin
+    emplacement: Sous le moulin
+    circuit: td-pompes-arrosage-c02
+    dessert: [local-technique-pompage, maraichage-citernes]
+    notes: Remplit les citernes de la parcelle maraîchage en passant par le local technique pompage.
 
   - id: pompe-clairiere
     nom: Pompe de la clairière
@@ -35,4 +45,4 @@ equipements:
     emplacement: Sous le moulin
     circuit: td-pompe-clairiere-c01
     a_confirmer: true
-    notes: Une des 3 pompes situées sous le moulin ; commandée depuis le tableau pompe clairière.
+    notes: Commandée depuis le tableau pompe clairière (sous le hangar de la ferme).

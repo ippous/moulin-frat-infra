@@ -19,8 +19,3 @@ protections:
         libelle: Prises séjour
         calibre_a: 16
         section_mm2: 2.5
-      - id: td-maison-c03
-        libelle: Départ annexe / pompage
-        calibre_a: 20
-        section_mm2: 6
-        a_confirmer: true

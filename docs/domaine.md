@@ -17,7 +17,7 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
       - [Sellerie Attelage](https://todo.jaume-eric.com/objets/17aae322-9264-4caf-822d-be32f589c623) `ferme-sellerie`
     - [Écurie](https://todo.jaume-eric.com/objets/d5d60feb-bb3d-4522-b7a5-46c91e18b587) `ferme-ecurie`
     - [Atelier (Bergerie)](https://todo.jaume-eric.com/objets/4d3b4e92-3aeb-4424-9dc4-fd25c0308d2d) `ferme-atelier-bergerie`
-    - [Atelier (Électrique)](https://todo.jaume-eric.com/objets/4c0a0208-43a3-4435-b402-c2b1df1b4bff) `ferme-atelier-electrique`
+    - [Atelier (Électrique)](https://todo.jaume-eric.com/objets/4c0a0208-43a3-4435-b402-c2b1df1b4bff) `ferme-atelier-electrique` — 1 équipement(s)
   - [Maison](https://todo.jaume-eric.com/objets/7bea609d-0082-490e-ab61-ecaa8dfbf84a) `maison` — 2 équipement(s)
     - [Auvent](https://todo.jaume-eric.com/objets/38b170ac-5a5d-48dc-9e1d-b6b41c1aea8b) `maison-auvent`
     - [Entrée](https://todo.jaume-eric.com/objets/919eaf13-32df-464e-b5da-e19b7c4499f7) `maison-entree`
@@ -43,13 +43,13 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
     - [Arboriculture](https://todo.jaume-eric.com/objets/1fa91d25-ad99-4d80-8cba-c3b5ff69ddd0) `maraichage-arboriculture`
     - [Abri vente à emporter](https://todo.jaume-eric.com/objets/a3efc43a-bc9d-4143-af29-d5bb57a0fe2f) `maraichage-abri-vente`
     - [Citernes souples](https://todo.jaume-eric.com/objets/8737d82e-54af-4429-b05d-16294d1a1768) `maraichage-citernes`
-    - [Local technique pompage](https://todo.jaume-eric.com/objets/86a97243-e4e3-40d1-ab07-70f23a91f0bc) `local-technique-pompage` — 3 équipement(s)
+    - [Local technique pompage](https://todo.jaume-eric.com/objets/86a97243-e4e3-40d1-ab07-70f23a91f0bc) `local-technique-pompage`
     - [Portail (maraîchage)](https://todo.jaume-eric.com/objets/ea594531-ce2e-41e5-b3d9-1c28b0fac419) `maraichage-portail`
   - [Carrière](https://todo.jaume-eric.com/objets/ff989cdc-2a31-4b86-9ac1-f8336be7f192) `carriere`
   - [Pâtures](https://todo.jaume-eric.com/objets/7aa5f12c-0cc8-4daf-9053-cdee65099413) `patures`
   - [Annexe](https://todo.jaume-eric.com/objets/8b25c5ff-2381-4564-b5e8-ab8335143f5b) `annexe`
     - [Maison Carrière](https://todo.jaume-eric.com/objets/e807218d-d75c-48c4-87e9-cc780565b07a) `annexe-maison-carriere`
-    - [Moulin](https://todo.jaume-eric.com/objets/8bee4ddd-0323-4aa7-8f5e-eaa595a12473) `annexe-moulin` — 1 équipement(s)
+    - [Moulin](https://todo.jaume-eric.com/objets/8bee4ddd-0323-4aa7-8f5e-eaa595a12473) `annexe-moulin` — 3 équipement(s)
     - [Salle de sport](https://todo.jaume-eric.com/objets/8735d00d-b548-43a0-bd28-6f2ce59ec2ff) `annexe-salle-sport`
     - [PoolHouse](https://todo.jaume-eric.com/objets/2173aee0-64c6-4c1e-83c4-2a03dbbac1c3) `annexe-pool-house`
     - [Abri voiture](https://todo.jaume-eric.com/objets/5aa003a7-1dff-4cae-8813-559c0f9fecf0) `annexe-abri-voiture`

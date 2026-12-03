@@ -1,0 +1,18 @@
+# Commandes des 2 pompes d'arrosage (remplissage des citernes du maraîchage).
+id: td-pompes-arrosage
+nom: Commandes pompes d'arrosage
+zone: ferme-atelier-electrique
+alimente_par: null
+a_confirmer: true
+notes: "Dans l'atelier électrique (Local 1 du logis de la ferme). Contient le module IRRICALL GSM. Alimentation amont à relever."
+protections:
+  - id: td-pompes-arrosage-p1
+    type: autre
+    a_confirmer: true
+    circuits:
+      - id: td-pompes-arrosage-c01
+        libelle: Pompe d'arrosage 1
+        a_confirmer: true
+      - id: td-pompes-arrosage-c02
+        libelle: Pompe d'arrosage 2
+        a_confirmer: true
