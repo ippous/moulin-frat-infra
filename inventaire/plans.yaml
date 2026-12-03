@@ -116,7 +116,7 @@ batiments:
       - niveau: 1er étage
         image: plans/ferme/grenier-1.png
         pieces:
-          - { nom: Grenier 1, notes: "Salle des fêtes — accès par l'Escalier Salle des Fêtes (Carnet) ; pas encore d'objet Carnet pour la salle elle-même" }
+          - { nom: Grenier 1, zone: ferme-salle-des-fetes, notes: "Accès par l'Escalier Salle des Fêtes" }
 
   - id: plan-ferme-dependances
     nom: Ferme — grange, écurie, hangar

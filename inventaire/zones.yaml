@@ -31,6 +31,11 @@ zones:
   type: piece
   parent: ferme-maison
   carnet: https://todo.jaume-eric.com/objets/6c7a229b-f82d-4755-a1c5-0f2911b7beb2
+- id: ferme-salle-des-fetes
+  nom: Salle des Fêtes
+  type: piece
+  parent: ferme-maison
+  carnet: https://todo.jaume-eric.com/objets/2ddabbee-56e3-4e07-a3a2-e1187cbad9de
 - id: ferme-sellerie
   nom: Sellerie Attelage
   type: piece

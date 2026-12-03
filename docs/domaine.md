@@ -13,6 +13,7 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
     - [Maison (ferme)](https://todo.jaume-eric.com/objets/1b635fcc-fafb-456b-a0b1-97ce7f630b9b) `ferme-maison`
       - [Escalier Salle des Fêtes](https://todo.jaume-eric.com/objets/f031a564-7cb0-4985-b3a1-217ab02b89a2) `ferme-escalier-salle-des-fetes`
       - [Escalier Sellerie Attelage](https://todo.jaume-eric.com/objets/6c7a229b-f82d-4755-a1c5-0f2911b7beb2) `ferme-escalier-sellerie`
+      - [Salle des Fêtes](https://todo.jaume-eric.com/objets/2ddabbee-56e3-4e07-a3a2-e1187cbad9de) `ferme-salle-des-fetes`
       - [Sellerie Attelage](https://todo.jaume-eric.com/objets/17aae322-9264-4caf-822d-be32f589c623) `ferme-sellerie`
     - [Écurie](https://todo.jaume-eric.com/objets/d5d60feb-bb3d-4522-b7a5-46c91e18b587) `ferme-ecurie`
     - [Atelier (Bergerie)](https://todo.jaume-eric.com/objets/4d3b4e92-3aeb-4424-9dc4-fd25c0308d2d) `ferme-atelier-bergerie`

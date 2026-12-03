@@ -161,7 +161,7 @@ Pas encore dans Carnet.
 
 | Pièce (plan) | Lieu Carnet | Notes |
 |---|---|---|
-| Grenier 1 | — | Salle des fêtes — accès par l'Escalier Salle des Fêtes (Carnet) ; pas encore d'objet Carnet pour la salle elle-même |
+| Grenier 1 | [Salle des Fêtes](https://todo.jaume-eric.com/objets/2ddabbee-56e3-4e07-a3a2-e1187cbad9de) | Accès par l'Escalier Salle des Fêtes |
 
 ## Ferme — grange, écurie, hangar — lieu Carnet : *à définir*
 
