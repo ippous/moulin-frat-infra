@@ -21,3 +21,9 @@
 | Module de commande de pompage IRRICALL GSM ⚠️ `irricall-gsm` | automate | Anjou Automation IRRICALL GSM | td-maison-c03 (Départ annexe / pompage) | — |
 | Pompe 1 ⚠️ `pompe-1` | pompe | — | — | — |
 | Pompe 2 ⚠️ `pompe-2` | pompe | — | — | — |
+
+## Le Moulin Frat › Turbine
+
+| Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |
+|---|---|---|---|---|
+| Turbine électrique (hydroélectricité du moulin) ⚠️ `turbine-electrique`<br/>📍 Maison, RDC — pièce « Machinerie » du plan (entre Salon/Séjour 2 et la cuisine) | energie | — | — | — |

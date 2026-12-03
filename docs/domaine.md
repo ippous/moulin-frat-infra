@@ -60,7 +60,7 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
   - [Pont](https://todo.jaume-eric.com/objets/a48e7269-df23-4e64-aac3-9ae2a63a77bc) `pont`
     - [Portail (pont)](https://todo.jaume-eric.com/objets/2114f129-ac58-4889-856d-ff85d043b7d1) `pont-portail`
   - [Portail](https://todo.jaume-eric.com/objets/1c8853fa-1933-4481-aea2-ee92eba84afd) `portail`
-  - [Turbine](https://todo.jaume-eric.com/objets/f6cebf9b-14a9-4c2a-80dc-b28034640780) `turbine`
+  - [Turbine](https://todo.jaume-eric.com/objets/f6cebf9b-14a9-4c2a-80dc-b28034640780) `turbine` — 1 équipement(s)
 
 ## Parcelles cadastrales — 29 parcelles, 20.81 ha
 

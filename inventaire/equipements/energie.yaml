@@ -1,0 +1,8 @@
+equipements:
+  - id: turbine-electrique
+    nom: Turbine électrique (hydroélectricité du moulin)
+    categorie: energie
+    zone: turbine
+    emplacement: Maison, RDC — pièce « Machinerie » du plan (entre Salon/Séjour 2 et la cuisine)
+    a_confirmer: true
+    notes: Puissance, génératrice, régulation, raccordement (autoconsommation ou injection Enedis) et protections à relever.

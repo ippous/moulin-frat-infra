@@ -11,7 +11,7 @@
 - **Local sans nom (entre Penderie 1 et le salon)** — Moulin — maison d'habitation, RDC : Pièce sans nom sur le plan, au pied de l'escalier ; arrivée de la box internet
 - **ECS** — Moulin — maison d'habitation, RDC : Production d'eau chaude sanitaire
 - **Local cuve fioul** — Moulin — maison d'habitation, RDC : Chauffage fioul — chaudière à localiser
-- **Machinerie** — Moulin — maison d'habitation, RDC : Mécanisme du moulin ? lien avec la turbine à vérifier
+- **Machinerie** — Moulin — maison d'habitation, RDC : Emplacement de la turbine électrique
 - **Local compteurs EDF** — Moulin — maison d'habitation, 1er étage : Point de livraison Enedis — origine de l'arbre électrique
 
 
@@ -39,7 +39,7 @@
 | Escalier accès entrée 2 | — |  |
 | 🔌 ECS | — | Production d'eau chaude sanitaire |
 | 🔌 Local cuve fioul | — | Chauffage fioul — chaudière à localiser |
-| 🔌 Machinerie | — | Mécanisme du moulin ? lien avec la turbine à vérifier |
+| 🔌 Machinerie | [Turbine](https://todo.jaume-eric.com/objets/f6cebf9b-14a9-4c2a-80dc-b28034640780) | Emplacement de la turbine électrique |
 
 ### 1er étage
 

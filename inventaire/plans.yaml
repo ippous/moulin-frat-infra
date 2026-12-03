@@ -26,7 +26,7 @@ batiments:
           - { nom: Escalier accès entrée 2 }
           - { nom: ECS, technique: true, notes: "Production d'eau chaude sanitaire" }
           - { nom: Local cuve fioul, technique: true, notes: "Chauffage fioul — chaudière à localiser" }
-          - { nom: Machinerie, technique: true, notes: "Mécanisme du moulin ? lien avec la turbine à vérifier" }
+          - { nom: Machinerie, zone: turbine, technique: true, notes: "Emplacement de la turbine électrique" }
       - niveau: 1er étage
         image: plans/moulin/maison-1er.png
         pieces:
