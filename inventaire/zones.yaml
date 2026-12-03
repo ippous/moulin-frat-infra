@@ -201,6 +201,36 @@ zones:
   type: exterieur
   parent: moulin-frat
   carnet: https://todo.jaume-eric.com/objets/7aa5f12c-0cc8-4daf-9053-cdee65099413
+- id: md0293-mare
+  nom: Mare
+  type: exterieur
+  parent: patures
+  parcelle: 89352000MD0293
+  carnet: https://todo.jaume-eric.com/objets/744ae36d-1778-4656-9838-a5b4e866a8e6
+- id: md0293-tennis
+  nom: Tennis
+  type: exterieur
+  parent: patures
+  parcelle: 89352000MD0293
+  carnet: https://todo.jaume-eric.com/objets/7d899c9c-d093-40d4-a2eb-fca1425d1484
+- id: md0293-terrain-boules
+  nom: Terrain de boules
+  type: exterieur
+  parent: patures
+  parcelle: 89352000MD0293
+  carnet: https://todo.jaume-eric.com/objets/7c276dce-587f-4403-8a2f-9549fa8e11ee
+- id: md0293-portail
+  nom: Portail (MD 0293)
+  type: exterieur
+  parent: patures
+  parcelle: 89352000MD0293
+  carnet: https://todo.jaume-eric.com/objets/df84d8bc-f0e7-4c3c-b5ff-3437b81003ab
+- id: md0293-abri
+  nom: Abri (MD 0293)
+  type: batiment
+  parent: patures
+  parcelle: 89352000MD0293
+  carnet: https://todo.jaume-eric.com/objets/6dc3fc25-0c93-4e40-82c4-d3308288c6bf
 - id: annexe
   nom: Annexe
   type: batiment

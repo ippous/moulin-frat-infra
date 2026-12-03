@@ -47,6 +47,11 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
     - [Portail (maraîchage)](https://todo.jaume-eric.com/objets/ea594531-ce2e-41e5-b3d9-1c28b0fac419) `maraichage-portail`
   - [Carrière](https://todo.jaume-eric.com/objets/ff989cdc-2a31-4b86-9ac1-f8336be7f192) `carriere`
   - [Pâtures](https://todo.jaume-eric.com/objets/7aa5f12c-0cc8-4daf-9053-cdee65099413) `patures`
+    - [Mare](https://todo.jaume-eric.com/objets/744ae36d-1778-4656-9838-a5b4e866a8e6) `md0293-mare` — parcelle MD 0293
+    - [Tennis](https://todo.jaume-eric.com/objets/7d899c9c-d093-40d4-a2eb-fca1425d1484) `md0293-tennis` — parcelle MD 0293
+    - [Terrain de boules](https://todo.jaume-eric.com/objets/7c276dce-587f-4403-8a2f-9549fa8e11ee) `md0293-terrain-boules` — parcelle MD 0293
+    - [Portail (MD 0293)](https://todo.jaume-eric.com/objets/df84d8bc-f0e7-4c3c-b5ff-3437b81003ab) `md0293-portail` — parcelle MD 0293
+    - [Abri (MD 0293)](https://todo.jaume-eric.com/objets/6dc3fc25-0c93-4e40-82c4-d3308288c6bf) `md0293-abri` — parcelle MD 0293
   - [Annexe](https://todo.jaume-eric.com/objets/8b25c5ff-2381-4564-b5e8-ab8335143f5b) `annexe`
     - [Maison Carrière](https://todo.jaume-eric.com/objets/e807218d-d75c-48c4-87e9-cc780565b07a) `annexe-maison-carriere`
     - [Moulin](https://todo.jaume-eric.com/objets/8bee4ddd-0323-4aa7-8f5e-eaa595a12473) `annexe-moulin` — 3 équipement(s)
