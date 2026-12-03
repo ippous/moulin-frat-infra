@@ -30,7 +30,7 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
     - [Jardin d'Hiver](https://todo.jaume-eric.com/objets/9de24930-44ab-4b10-8e15-aba640e012a5) `maison-jardin-hiver`
     - [Notre Chambre](https://todo.jaume-eric.com/objets/3868b63d-9b01-4773-a4f8-3e739368bfee) `maison-notre-chambre`
     - [Bureau Sylvain](https://todo.jaume-eric.com/objets/c0dd52e0-ca71-4923-858c-d2aa2e88aa2f) `maison-bureau-sylvain`
-    - [Bureau Éric](https://todo.jaume-eric.com/objets/f2815206-a1f2-437f-afb1-49720e469ad1) `maison-bureau-eric`
+    - [Bureau Éric](https://todo.jaume-eric.com/objets/f2815206-a1f2-437f-afb1-49720e469ad1) `maison-bureau-eric` — 6 équipement(s)
     - [Chambre avec Salle d'eau](https://todo.jaume-eric.com/objets/fca51d56-d536-4aec-8aec-e94a3f15272f) `maison-chambre-salle-eau`
     - [Salle de Bain](https://todo.jaume-eric.com/objets/0d20ef2b-a61d-4d41-9403-3f2f98fa6ec2) `maison-salle-de-bain`
     - [Douche](https://todo.jaume-eric.com/objets/c73140f9-2985-4b0b-9e01-65f09ebe0d88) `maison-douche`

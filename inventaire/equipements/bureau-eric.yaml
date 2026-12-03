@@ -1,0 +1,55 @@
+# Système domotique / maison connectée d'Eric, installé dans son bureau (Chambre 3 du plan, 1er étage).
+equipements:
+  - id: raspberry-serveur
+    nom: Raspberry Pi — serveur Nabaztag et maison connectée
+    categorie: domotique
+    fabricant: Raspberry Pi
+    zone: maison-bureau-eric
+    etat: en-projet
+    reseau:
+      reseau: lan
+    liaisons: [nabaztags, mirror, ecran-miroir]
+    notes: Héberge le serveur des Nabaztag ; pilote l'écran miroir et le lecteur Mir:ror.
+
+  - id: nabaztags
+    nom: Lapins Nabaztag (v1 et Nabaztag:tag v2)
+    categorie: domotique
+    fabricant: Violet
+    zone: maison-bureau-eric
+    etat: en-projet
+    reseau:
+      reseau: lan
+    notes: Plusieurs lapins ; idée d'une alimentation commune pour 5 à 6 lapins.
+
+  - id: mirror
+    nom: Lecteur RFID Mir:ror
+    categorie: domotique
+    fabricant: Violet
+    zone: maison-bureau-eric
+    etat: en-projet
+    notes: Relié en USB au Raspberry Pi.
+
+  - id: ecran-miroir
+    nom: Écran miroir
+    categorie: audio-video
+    zone: maison-bureau-eric
+    etat: en-projet
+    notes: Affichage dédié piloté par le Raspberry Pi.
+
+  - id: pc-controle
+    nom: PC de contrôle
+    categorie: reseau
+    zone: maison-bureau-eric
+    etat: en-projet
+    reseau:
+      reseau: lan
+    notes: Alimentation séparée du reste du système.
+
+  - id: google-home
+    nom: Google Home
+    categorie: audio-video
+    fabricant: Google
+    zone: maison-bureau-eric
+    etat: en-projet
+    reseau:
+      reseau: lan

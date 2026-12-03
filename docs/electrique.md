@@ -31,6 +31,12 @@ flowchart LR
   td_pompes_arrosage --> td_pompes_arrosage_p1
   td_pompes_arrosage_c01("td-pompes-arrosage-c01<br/>Départ pompes d'arrosage (vers le boîtier sélecteur) — ?A ⚠️")
   td_pompes_arrosage_p1 --> td_pompes_arrosage_c01
+  nabaztags["Lapins Nabaztag (v1 et Nabaztag:tag v2)"]
+  raspberry_serveur -.-> nabaztags
+  mirror["Lecteur RFID Mir:ror"]
+  raspberry_serveur -.-> mirror
+  ecran_miroir["Écran miroir"]
+  raspberry_serveur -.-> ecran_miroir
   pompe_arrosage_1["Pompe d'arrosage 1"]
   irricall_gsm -.-> pompe_arrosage_1
   pompe_arrosage_2["Pompe d'arrosage 2"]
