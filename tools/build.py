@@ -92,6 +92,8 @@ for w in reseau_doc.get("wifi", []):
         errors.append(f"Wi-Fi {w['ssid']} : réseau inconnu « {w['reseau']} »")
 
 for z in zones.values():
+    if z.get("parcelle") and z["parcelle"] not in parcelles:
+        errors.append(f"zone {z['id']} : parcelle inconnue « {z['parcelle']} »")
     if z.get("parent") and z["parent"] not in zones:
         errors.append(f"zone {z['id']} : parent inconnu « {z['parent']} »")
 
@@ -196,7 +198,14 @@ def tree(zid: str, depth: int, out: list):
     z = zones[zid]
     nom = f"[{z['nom']}]({z['carnet']})" if z.get("carnet") else z["nom"]
     nb = sum(1 for e in equipements.values() if e.get("zone") == zid)
-    out.append(f"{'  ' * depth}- {nom} `{zid}`{flag(z)}" + (f" — {nb} équipement(s)" if nb else ""))
+    extra = ""
+    if z.get("etat") == "en-projet":
+        extra += " — *en projet*"
+    if z.get("parcelle"):
+        extra += f" — parcelle {z['parcelle'][-6:-4]} {z['parcelle'][-4:]}"
+    if z.get("emplacement"):
+        extra += f" ({z['emplacement']})"
+    out.append(f"{'  ' * depth}- {nom} `{zid}`{flag(z)}{extra}" + (f" — {nb} équipement(s)" if nb else ""))
     for c in (c for c in zones.values() if c.get("parent") == zid):
         tree(c["id"], depth + 1, out)
 

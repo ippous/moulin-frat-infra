@@ -44,6 +44,19 @@
           },
           "notes": {
             "type": "string"
+          },
+          "parcelle": {
+            "type": "string",
+            "description": "idu de la parcelle cadastrale"
+          },
+          "emplacement": {
+            "type": "string"
+          },
+          "etat": {
+            "enum": [
+              "existant",
+              "en-projet"
+            ]
           }
         }
       }

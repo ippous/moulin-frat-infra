@@ -53,6 +53,8 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
     - [Salle de sport](https://todo.jaume-eric.com/objets/8735d00d-b548-43a0-bd28-6f2ce59ec2ff) `annexe-salle-sport`
     - [PoolHouse](https://todo.jaume-eric.com/objets/2173aee0-64c6-4c1e-83c4-2a03dbbac1c3) `annexe-pool-house`
     - [Abri voiture](https://todo.jaume-eric.com/objets/5aa003a7-1dff-4cae-8813-559c0f9fecf0) `annexe-abri-voiture`
+    - [Abri à bois](https://todo.jaume-eric.com/objets/35971d1b-cf4b-4162-ad02-bbf9c4c20a1d) `annexe-abri-bois` — parcelle ME 0317 (Derrière le garage, accolé)
+    - [Abri à poneys (futur)](https://todo.jaume-eric.com/objets/53271b90-8806-49bf-828a-97fa10d785cd) `annexe-abri-poneys` — *en projet* — parcelle ME 0317 (Derrière le garage, accolé)
     - [Local Poubelle](https://todo.jaume-eric.com/objets/1d3c2987-599e-485e-8308-2c1a54a84d18) `annexe-local-poubelle`
     - [Vestiaire](https://todo.jaume-eric.com/objets/f249b1cf-e6a3-4fcb-9c74-5768da295a88) `annexe-vestiaire`
     - [Pergola](https://todo.jaume-eric.com/objets/38e6d698-c037-4116-8ff8-9848b33eccc1) `annexe-pergola`

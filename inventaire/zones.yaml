@@ -231,6 +231,21 @@ zones:
   type: batiment
   parent: annexe
   carnet: https://todo.jaume-eric.com/objets/5aa003a7-1dff-4cae-8813-559c0f9fecf0
+- id: annexe-abri-bois
+  nom: Abri à bois
+  type: batiment
+  parent: annexe
+  parcelle: 89352000ME0317
+  emplacement: Derrière le garage, accolé
+  carnet: https://todo.jaume-eric.com/objets/35971d1b-cf4b-4162-ad02-bbf9c4c20a1d
+- id: annexe-abri-poneys
+  nom: Abri à poneys (futur)
+  type: batiment
+  parent: annexe
+  parcelle: 89352000ME0317
+  emplacement: Derrière le garage, accolé
+  etat: en-projet
+  carnet: https://todo.jaume-eric.com/objets/53271b90-8806-49bf-828a-97fa10d785cd
 - id: annexe-local-poubelle
   nom: Local Poubelle
   type: local-technique
