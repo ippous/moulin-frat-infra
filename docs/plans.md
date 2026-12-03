@@ -100,18 +100,18 @@ Sans rapport avec les ateliers Bergerie / Électrique de la ferme ; pas encore d
 |---|---|---|
 | Grenier sur atelier | — |  |
 
-## Moulin — hangar — lieu Carnet : *à définir*
+## Moulin — garage — lieu Carnet : [Abri voiture](https://todo.jaume-eric.com/objets/5aa003a7-1dff-4cae-8813-559c0f9fecf0)
 
-Distinct du hangar de la ferme ; pas encore dans Carnet.
+Appelé « Hangar » sur le plan ; sert de garage. Distinct du hangar de la ferme.
 
 
 ### RDC
 
-![Moulin — hangar — RDC](../plans/moulin/hangar.png)
+![Moulin — garage — RDC](../plans/moulin/garage.png)
 
 | Pièce (plan) | Lieu Carnet | Notes |
 |---|---|---|
-| Hangar | — |  |
+| Garage | [Abri voiture](https://todo.jaume-eric.com/objets/5aa003a7-1dff-4cae-8813-559c0f9fecf0) | « Hangar » sur le plan |
 
 ## Moulin — locaux 2 et 3 — lieu Carnet : *à définir*
 

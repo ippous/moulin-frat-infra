@@ -72,14 +72,15 @@ batiments:
         pieces:
           - { nom: Grenier sur atelier }
 
-  - id: plan-moulin-hangar
-    nom: Moulin — hangar
-    notes: Distinct du hangar de la ferme ; pas encore dans Carnet.
+  - id: plan-moulin-garage
+    nom: Moulin — garage
+    zone: annexe-abri-voiture
+    notes: "Appelé « Hangar » sur le plan ; sert de garage. Distinct du hangar de la ferme."
     niveaux:
       - niveau: RDC
-        image: plans/moulin/hangar.png
+        image: plans/moulin/garage.png
         pieces:
-          - { nom: Hangar }
+          - { nom: Garage, zone: annexe-abri-voiture, notes: "« Hangar » sur le plan" }
 
   - id: plan-moulin-locaux
     nom: Moulin — locaux 2 et 3
