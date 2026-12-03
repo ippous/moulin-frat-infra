@@ -15,7 +15,7 @@ batiments:
           - { nom: Entrée 2 }
           - { nom: Cuisine, zone: maison-cuisine, a_confirmer: true }
           - { nom: Toilettes 1, zone: maison-wc-rdc, a_confirmer: true }
-          - { nom: Penderie 1, zone: maison-dressing-rdc, a_confirmer: true }
+          - { nom: Penderie 1, zone: maison-dressing-rdc, a_confirmer: true, technique: true, notes: "Arrivée de la box internet, entre la penderie et le dessous de l'escalier" }
           - { nom: Salon/Séjour 1, zone: maison-salle-a-manger }
           - { nom: Salon/Séjour 2, zone: maison-salon }
           - { nom: Bibliothèque, zone: maison-jardin-hiver }

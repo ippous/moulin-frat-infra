@@ -1,0 +1,11 @@
+equipements:
+  - id: box-internet
+    nom: Box internet
+    categorie: reseau
+    zone: maison
+    emplacement: RDC, entre la Penderie 1 et le dessous de l'escalier d'accès au 1er étage (plan maison-rdc)
+    reseau:
+      reseau: lan
+      ip: 192.168.1.1
+    a_confirmer: true
+    notes: Opérateur, modèle et type de ligne (fibre / ADSL) à renseigner. IP supposée = passerelle du LAN.

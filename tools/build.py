@@ -174,7 +174,8 @@ for zid in zones:
         alim = f"{circ} ({circuits[circ]['libelle']})" if circ else "—"
         ip = e.get("reseau", {}).get("ip", "—")
         nom = f"[{e['nom']}]({e['carnet']})" if e.get("carnet") else e["nom"]
-        lines.append(f"| {nom}{flag(e)} `{e['id']}` | {e.get('categorie','—')} | {fab} | {alim} | {ip} |")
+        empl = f"<br/>📍 {e['emplacement']}" if e.get("emplacement") else ""
+        lines.append(f"| {nom}{flag(e)} `{e['id']}`{empl} | {e.get('categorie','—')} | {fab} | {alim} | {ip} |")
 sans_zone = [e for e in equipements.values() if not e.get("zone")]
 if sans_zone:
     lines.append("\n## Sans zone\n")
