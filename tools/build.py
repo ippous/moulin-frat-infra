@@ -51,6 +51,11 @@ bat_doc = load(bat_file)
 validate(bat_doc, "batiments.schema.json", bat_file)
 batiments = bat_doc.get("batiments", [])
 
+plans_file = INV / "plans.yaml"
+plans_doc = load(plans_file)
+validate(plans_doc, "plans.schema.json", plans_file)
+plans = plans_doc.get("batiments", [])
+
 reseau_file = INV / "reseau.yaml"
 reseau_doc = load(reseau_file)
 validate(reseau_doc, "reseau.schema.json", reseau_file)
@@ -94,6 +99,16 @@ for b in batiments:
         errors.append(f"bâtiment IGN {b['gid']} : zone inconnue « {b['zone']} »")
     if b.get("parcelle") and b["parcelle"] not in parcelles:
         errors.append(f"bâtiment IGN {b['gid']} : parcelle hors projet « {b['parcelle']} »")
+
+for pb in plans:
+    if pb.get("zone") and pb["zone"] not in zones:
+        errors.append(f"plan {pb['id']} : zone inconnue « {pb['zone']} »")
+    for nv in pb["niveaux"]:
+        if nv.get("image") and not (ROOT / nv["image"]).exists():
+            errors.append(f"plan {pb['id']} : image introuvable « {nv['image']} »")
+        for pc in nv["pieces"]:
+            if pc.get("zone") and pc["zone"] not in zones:
+                errors.append(f"plan {pb['id']} / {pc['nom']} : zone inconnue « {pc['zone']} »")
 
 for t in tableaux.values():
     if t["zone"] not in zones:
@@ -192,6 +207,29 @@ for b in batiments:
     zone = zones[b["zone"]]["nom"] if b.get("zone") else "⚠️ à attribuer"
     d.append(f"| {b['gid']} | {b['type']} | {b.get('surface_m2','?')} m² | {par} | {zone} |")
 (DOCS / "domaine.md").write_text("\n".join(d) + "\n", encoding="utf-8")
+
+# plans.md : plans par bâtiment et niveau, correspondance pièces ↔ lieux Carnet
+pl = [HEADER, "# Plans intérieurs\n\n🔌 = pièce technique. ⚠️ = correspondance à confirmer.\n"]
+tech = []
+for pb in plans:
+    z = zones.get(pb.get("zone"))
+    lien = f" — lieu Carnet : [{z['nom']}]({z['carnet']}){flag(pb)}" if z else " — lieu Carnet : *à définir*"
+    pl.append(f"\n## {pb['nom']}{lien}\n")
+    for nv in pb["niveaux"]:
+        pl.append(f"\n### {nv['niveau']}\n")
+        if nv.get("image"):
+            pl.append(f"![{pb['nom']} — {nv['niveau']}](../{nv['image']})\n")
+        pl.append("| Pièce (plan) | Lieu Carnet | Notes |\n|---|---|---|")
+        for pc in nv["pieces"]:
+            zz = zones.get(pc.get("zone"))
+            cel = f"[{zz['nom']}]({zz['carnet']}){flag(pc)}" if zz else "—"
+            ic = "🔌 " if pc.get("technique") else ""
+            pl.append(f"| {ic}{pc['nom']} | {cel} | {pc.get('notes','')} |")
+            if pc.get("technique"):
+                tech.append(f"- **{pc['nom']}** — {pb['nom']}, {nv['niveau']}" + (f" : {pc['notes']}" if pc.get("notes") else ""))
+if tech:
+    pl.insert(2, "\n## Pièces techniques\n\n" + "\n".join(tech) + "\n")
+(DOCS / "plans.md").write_text("\n".join(pl) + "\n", encoding="utf-8")
 
 # electrique.md (Mermaid : tableau → protection → circuit → équipements)
 m = ["```mermaid", "flowchart LR"]

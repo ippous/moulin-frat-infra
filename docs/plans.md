@@ -1,0 +1,181 @@
+<!-- Fichier généré par tools/build.py — ne pas éditer à la main. -->
+
+
+# Plans intérieurs
+
+🔌 = pièce technique. ⚠️ = correspondance à confirmer.
+
+
+## Pièces techniques
+
+- **ECS** — Moulin — maison d'habitation, RDC : Production d'eau chaude sanitaire
+- **Local cuve fioul** — Moulin — maison d'habitation, RDC : Chauffage fioul — chaudière à localiser
+- **Machinerie** — Moulin — maison d'habitation, RDC : Mécanisme du moulin ? lien avec la turbine à vérifier
+- **Local compteurs EDF** — Moulin — maison d'habitation, 1er étage : Point de livraison Enedis — origine de l'arbre électrique
+
+
+## Moulin — maison d'habitation — lieu Carnet : [Maison](https://todo.jaume-eric.com/objets/7bea609d-0082-490e-ab61-ecaa8dfbf84a) ⚠️
+
+
+### RDC
+
+![Moulin — maison d'habitation — RDC](../plans/moulin/maison-rdc.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Entrée 1 | [Entrée](https://todo.jaume-eric.com/objets/919eaf13-32df-464e-b5da-e19b7c4499f7) ⚠️ |  |
+| Entrée 2 | — |  |
+| Cuisine | [Cuisine](https://todo.jaume-eric.com/objets/46d5555c-8f2c-4051-b43c-73fecb59a619) ⚠️ |  |
+| Toilettes 1 | [WC RDC](https://todo.jaume-eric.com/objets/0d29270c-d94a-4c52-a6c6-f6f164ac657d) ⚠️ |  |
+| Penderie 1 | [Dressing RDC](https://todo.jaume-eric.com/objets/37569205-496c-41ba-8f17-51dc42bfd94b) ⚠️ |  |
+| Salon/Séjour 1 | — |  |
+| Salon/Séjour 2 | — |  |
+| Bibliothèque | — |  |
+| Débarras 1 | — |  |
+| Débarras 2 | — |  |
+| Escalier accès 1er étage 1 | — |  |
+| Escalier accès entrée 2 | — |  |
+| 🔌 ECS | — | Production d'eau chaude sanitaire |
+| 🔌 Local cuve fioul | — | Chauffage fioul — chaudière à localiser |
+| 🔌 Machinerie | — | Mécanisme du moulin ? lien avec la turbine à vérifier |
+
+### 1er étage
+
+![Moulin — maison d'habitation — 1er étage](../plans/moulin/maison-1er.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Palier | — |  |
+| Couloir | — |  |
+| Bureau | — |  |
+| Chambre 1 | — |  |
+| Chambre 2 | — |  |
+| Chambre 3 | — |  |
+| Chambre 4 | — |  |
+| Dressing 1 | — |  |
+| Dressing 2 | — |  |
+| Salle de bains | [Salle de Bain](https://todo.jaume-eric.com/objets/0d20ef2b-a61d-4d41-9403-3f2f98fa6ec2) ⚠️ |  |
+| Salle d'eau 1 | — |  |
+| Salle d'eau 2 | — |  |
+| Toilettes 2 | — |  |
+| Penderie 2 | — |  |
+| Penderie 3 | — |  |
+| Penderie 4 | — |  |
+| Escalier accès 2ème étage | — |  |
+| 🔌 Local compteurs EDF | — | Point de livraison Enedis — origine de l'arbre électrique |
+
+### 2e étage
+
+![Moulin — maison d'habitation — 2e étage](../plans/moulin/maison-2e.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Pièce palière | — |  |
+| Pièce 1 | — | Chambre mansardée côté Moulin ou côté Cour ? |
+| Pièce 2 | — | Chambre mansardée côté Moulin ou côté Cour ? |
+| Local lavabo | — |  |
+| Combles 1 | — |  |
+| Combles 2 | — |  |
+
+## Moulin — atelier et local 1 — lieu Carnet : *à définir*
+
+
+### RDC
+
+![Moulin — atelier et local 1 — RDC](../plans/moulin/atelier-local1-rdc.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Local 1 | — |  |
+| Atelier | — |  |
+| Préau | — |  |
+
+### 1er étage
+
+![Moulin — atelier et local 1 — 1er étage](../plans/moulin/atelier-grenier.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Grenier sur atelier | — |  |
+
+## Moulin — hangar — lieu Carnet : *à définir*
+
+
+### RDC
+
+![Moulin — hangar — RDC](../plans/moulin/hangar.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Hangar | — |  |
+
+## Moulin — locaux 2 et 3 — lieu Carnet : *à définir*
+
+
+### RDC
+
+![Moulin — locaux 2 et 3 — RDC](../plans/moulin/locaux-2-3-rdc.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Local 2 | — |  |
+| Local 3 | — |  |
+
+### 1er étage
+
+![Moulin — locaux 2 et 3 — 1er étage](../plans/moulin/locaux-2-3-grenier.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Grenier sur local 2 et 3 | — |  |
+
+## Ferme — logis — lieu Carnet : [Maison (ferme)](https://todo.jaume-eric.com/objets/1b635fcc-fafb-456b-a0b1-97ce7f630b9b) ⚠️
+
+
+### RDC
+
+![Ferme — logis — RDC](../plans/ferme/logis-rdc.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Entrée | — |  |
+| Salon/Séjour | — |  |
+| Cuisine | — |  |
+| Salle de bains | — |  |
+| Toilettes | — |  |
+| Chambre | — |  |
+| Pièce | — |  |
+| Sellerie | [Sellerie Attelage](https://todo.jaume-eric.com/objets/17aae322-9264-4caf-822d-be32f589c623) ⚠️ |  |
+| Local 1 | — |  |
+| Auvent | — |  |
+
+### 1er étage
+
+![Ferme — logis — 1er étage](../plans/ferme/grenier-1.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Grenier 1 | — | Salle des fêtes ? (escalier extérieur) |
+
+## Ferme — grange, écurie, hangar — lieu Carnet : *à définir*
+
+
+### RDC
+
+![Ferme — grange, écurie, hangar — RDC](../plans/ferme/grange-ecurie-hangar.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Hangar | [Hangar](https://todo.jaume-eric.com/objets/097b8174-0e99-49aa-abd2-ca16eb78d654) ⚠️ |  |
+| Grange | — |  |
+| Écurie | [Écurie](https://todo.jaume-eric.com/objets/d5d60feb-bb3d-4522-b7a5-46c91e18b587) ⚠️ |  |
+| Local 2 | — |  |
+
+### 1er étage
+
+![Ferme — grange, écurie, hangar — 1er étage](../plans/ferme/greniers-2-3.png)
+
+| Pièce (plan) | Lieu Carnet | Notes |
+|---|---|---|
+| Grenier 2 | — |  |
+| Grenier 3 | — |  |

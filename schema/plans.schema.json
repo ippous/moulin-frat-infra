@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "batiments"
+  ],
+  "properties": {
+    "batiments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "nom",
+          "niveaux"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nom": {
+            "type": "string"
+          },
+          "zone": {
+            "type": "string"
+          },
+          "a_confirmer": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "niveaux": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "niveau",
+                "pieces"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "niveau": {
+                  "type": "string"
+                },
+                "image": {
+                  "type": "string"
+                },
+                "pieces": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "nom"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "nom": {
+                        "type": "string"
+                      },
+                      "zone": {
+                        "type": "string"
+                      },
+                      "technique": {
+                        "type": "boolean"
+                      },
+                      "a_confirmer": {
+                        "type": "boolean"
+                      },
+                      "notes": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

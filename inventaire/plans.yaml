@@ -1,0 +1,132 @@
+# Plans intérieurs (relevés d'avril 2025, dossiers MF_PLANS INTERIEURS MOULIN / FERME).
+# Chaque pièce du plan peut être reliée à un lieu de zones.yaml (donc à Carnet) par « zone ».
+# technique: true = pièce qui compte pour l'installation (compteur, tableau, chaufferie, eau chaude…).
+# a_confirmer: true = correspondance proposée, à valider.
+batiments:
+  - id: plan-moulin-maison
+    nom: Moulin — maison d'habitation
+    zone: maison
+    a_confirmer: true
+    niveaux:
+      - niveau: RDC
+        image: plans/moulin/maison-rdc.png
+        pieces:
+          - { nom: Entrée 1, zone: maison-entree, a_confirmer: true }
+          - { nom: Entrée 2 }
+          - { nom: Cuisine, zone: maison-cuisine, a_confirmer: true }
+          - { nom: Toilettes 1, zone: maison-wc-rdc, a_confirmer: true }
+          - { nom: Penderie 1, zone: maison-dressing-rdc, a_confirmer: true }
+          - { nom: Salon/Séjour 1 }
+          - { nom: Salon/Séjour 2 }
+          - { nom: Bibliothèque }
+          - { nom: Débarras 1 }
+          - { nom: Débarras 2 }
+          - { nom: Escalier accès 1er étage 1 }
+          - { nom: Escalier accès entrée 2 }
+          - { nom: ECS, technique: true, notes: "Production d'eau chaude sanitaire" }
+          - { nom: Local cuve fioul, technique: true, notes: "Chauffage fioul — chaudière à localiser" }
+          - { nom: Machinerie, technique: true, notes: "Mécanisme du moulin ? lien avec la turbine à vérifier" }
+      - niveau: 1er étage
+        image: plans/moulin/maison-1er.png
+        pieces:
+          - { nom: Palier }
+          - { nom: Couloir }
+          - { nom: Bureau }
+          - { nom: Chambre 1 }
+          - { nom: Chambre 2 }
+          - { nom: Chambre 3 }
+          - { nom: Chambre 4 }
+          - { nom: Dressing 1 }
+          - { nom: Dressing 2 }
+          - { nom: Salle de bains, zone: maison-salle-de-bain, a_confirmer: true }
+          - { nom: Salle d'eau 1 }
+          - { nom: Salle d'eau 2 }
+          - { nom: Toilettes 2 }
+          - { nom: Penderie 2 }
+          - { nom: Penderie 3 }
+          - { nom: Penderie 4 }
+          - { nom: Escalier accès 2ème étage }
+          - { nom: Local compteurs EDF, technique: true, notes: "Point de livraison Enedis — origine de l'arbre électrique" }
+      - niveau: 2e étage
+        image: plans/moulin/maison-2e.png
+        pieces:
+          - { nom: Pièce palière }
+          - { nom: Pièce 1, notes: "Chambre mansardée côté Moulin ou côté Cour ?" }
+          - { nom: Pièce 2, notes: "Chambre mansardée côté Moulin ou côté Cour ?" }
+          - { nom: Local lavabo }
+          - { nom: Combles 1 }
+          - { nom: Combles 2 }
+
+  - id: plan-moulin-atelier
+    nom: Moulin — atelier et local 1
+    niveaux:
+      - niveau: RDC
+        image: plans/moulin/atelier-local1-rdc.png
+        pieces:
+          - { nom: Local 1 }
+          - { nom: Atelier }
+          - { nom: Préau }
+      - niveau: 1er étage
+        image: plans/moulin/atelier-grenier.png
+        pieces:
+          - { nom: Grenier sur atelier }
+
+  - id: plan-moulin-hangar
+    nom: Moulin — hangar
+    niveaux:
+      - niveau: RDC
+        image: plans/moulin/hangar.png
+        pieces:
+          - { nom: Hangar }
+
+  - id: plan-moulin-locaux
+    nom: Moulin — locaux 2 et 3
+    niveaux:
+      - niveau: RDC
+        image: plans/moulin/locaux-2-3-rdc.png
+        pieces:
+          - { nom: Local 2 }
+          - { nom: Local 3 }
+      - niveau: 1er étage
+        image: plans/moulin/locaux-2-3-grenier.png
+        pieces:
+          - { nom: Grenier sur local 2 et 3 }
+
+  - id: plan-ferme-logis
+    nom: Ferme — logis
+    zone: ferme-maison
+    a_confirmer: true
+    niveaux:
+      - niveau: RDC
+        image: plans/ferme/logis-rdc.png
+        pieces:
+          - { nom: Entrée }
+          - { nom: Salon/Séjour }
+          - { nom: Cuisine }
+          - { nom: Salle de bains }
+          - { nom: Toilettes }
+          - { nom: Chambre }
+          - { nom: Pièce }
+          - { nom: Sellerie, zone: ferme-sellerie, a_confirmer: true }
+          - { nom: Local 1 }
+          - { nom: Auvent }
+      - niveau: 1er étage
+        image: plans/ferme/grenier-1.png
+        pieces:
+          - { nom: Grenier 1, notes: "Salle des fêtes ? (escalier extérieur)" }
+
+  - id: plan-ferme-dependances
+    nom: Ferme — grange, écurie, hangar
+    niveaux:
+      - niveau: RDC
+        image: plans/ferme/grange-ecurie-hangar.png
+        pieces:
+          - { nom: Hangar, zone: ferme-hangar, a_confirmer: true }
+          - { nom: Grange }
+          - { nom: Écurie, zone: ferme-ecurie, a_confirmer: true }
+          - { nom: Local 2 }
+      - niveau: 1er étage
+        image: plans/ferme/greniers-2-3.png
+        pieces:
+          - { nom: Grenier 2 }
+          - { nom: Grenier 3 }

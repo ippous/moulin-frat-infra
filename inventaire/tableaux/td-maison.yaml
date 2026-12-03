@@ -4,6 +4,7 @@ nom: Tableau principal — maison
 zone: maison
 alimente_par: null          # id du circuit amont pour un tableau divisionnaire
 a_confirmer: true
+notes: "Le plan du 1er étage de la maison situe un « Local compteurs EDF » : vérifier si le tableau principal y est aussi."
 protections:
   - id: td-maison-ag
     type: interrupteur-differentiel

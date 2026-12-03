@@ -13,13 +13,15 @@ inventaire/
   zones.yaml            # lieux, calqués sur l'arbre « Le Moulin Frat » de Carnet (avec URL Carnet)
   parcelles.yaml        # 29 parcelles du projet Cadastre Web « Moulin Frat » (lieu-dit, contenance, URL Carnet)
   batiments-cadastre.yaml # emprises de bâtiments IGN, à rattacher à une zone
+  plans.yaml            # plans intérieurs : bâtiments, niveaux, pièces ↔ lieux Carnet
   reseau.yaml           # réseaux, VLAN, plages IP, SSID (jamais de mot de passe)
   tableaux/*.yaml       # un fichier par tableau électrique : protections et circuits
   equipements/*.yaml    # un fichier par équipement (ou famille d'équipements)
 schema/                 # schémas JSON de validation
 tools/build.py          # valide l'inventaire et génère docs/
 tools/fetch_geo.py      # télécharge les géométries IGN dans geo/ (GitHub les affiche sur une carte)
-docs/                   # domaine.md, inventaire.md, electrique.md, reseau.md (générés)
+plans/                  # images des plans intérieurs (moulin/, ferme/)
+docs/                   # plans.md, domaine.md, inventaire.md, electrique.md, reseau.md (générés)
 ```
 
 ## Les trois référentiels
