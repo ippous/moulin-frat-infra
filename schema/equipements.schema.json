@@ -120,6 +120,14 @@
           "emplacement": {
             "type": "string",
             "description": "Position précise dans la zone (repère du plan)"
+          },
+          "etat": {
+            "enum": [
+              "en-service",
+              "hors-service",
+              "en-projet",
+              "depose"
+            ]
           }
         }
       }

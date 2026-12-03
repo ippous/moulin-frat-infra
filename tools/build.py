@@ -175,6 +175,8 @@ for zid in zones:
         ip = e.get("reseau", {}).get("ip", "—")
         nom = f"[{e['nom']}]({e['carnet']})" if e.get("carnet") else e["nom"]
         empl = f"<br/>📍 {e['emplacement']}" if e.get("emplacement") else ""
+        if e.get("etat") and e["etat"] != "en-service":
+            empl = f" — **{e['etat'].replace('-', ' ')}**" + empl
         lines.append(f"| {nom}{flag(e)} `{e['id']}`{empl} | {e.get('categorie','—')} | {fab} | {alim} | {ip} |")
 sans_zone = [e for e in equipements.values() if not e.get("zone")]
 if sans_zone:

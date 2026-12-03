@@ -2,6 +2,7 @@ equipements:
   - id: turbine-electrique
     nom: Turbine électrique (hydroélectricité du moulin)
     categorie: energie
+    etat: hors-service
     zone: turbine
     emplacement: Maison, RDC — pièce « Machinerie » du plan (entre Salon/Séjour 2 et la cuisine)
     a_confirmer: true

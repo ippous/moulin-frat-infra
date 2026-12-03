@@ -26,4 +26,4 @@
 
 | Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |
 |---|---|---|---|---|
-| Turbine électrique (hydroélectricité du moulin) ⚠️ `turbine-electrique`<br/>📍 Maison, RDC — pièce « Machinerie » du plan (entre Salon/Séjour 2 et la cuisine) | energie | — | — | — |
+| Turbine électrique (hydroélectricité du moulin) ⚠️ `turbine-electrique` — **hors service**<br/>📍 Maison, RDC — pièce « Machinerie » du plan (entre Salon/Séjour 2 et la cuisine) | energie | — | — | — |
