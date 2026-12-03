@@ -3,7 +3,7 @@ equipements:
     nom: Box internet
     categorie: reseau
     zone: maison
-    emplacement: RDC, entre la Penderie 1 et le dessous de l'escalier d'accès au 1er étage (plan maison-rdc)
+    emplacement: RDC, petite pièce sans nom entre la Penderie 1 et le salon, au pied de l'escalier (plan maison-rdc)
     reseau:
       reseau: lan
       ip: 192.168.1.1

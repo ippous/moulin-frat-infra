@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 | Contrôleur domotique IPX800 ⚠️ `ipx800` | domotique | GCE Electronics IPX800 | — | 192.168.1.50 |
 | Centrale d'alarme Ajax ⚠️ `alarme-ajax` | securite | Ajax Systems | — | — |
-| Box internet ⚠️ `box-internet`<br/>📍 RDC, entre la Penderie 1 et le dessous de l'escalier d'accès au 1er étage (plan maison-rdc) | reseau | — | — | 192.168.1.1 |
+| Box internet ⚠️ `box-internet`<br/>📍 RDC, petite pièce sans nom entre la Penderie 1 et le salon, au pied de l'escalier (plan maison-rdc) | reseau | — | — | 192.168.1.1 |
 
 ## Le Moulin Frat › Maraîchage › Local technique pompage
 
