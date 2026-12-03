@@ -18,7 +18,7 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
     - [Écurie](https://todo.jaume-eric.com/objets/d5d60feb-bb3d-4522-b7a5-46c91e18b587) `ferme-ecurie`
     - [Atelier (Bergerie)](https://todo.jaume-eric.com/objets/4d3b4e92-3aeb-4424-9dc4-fd25c0308d2d) `ferme-atelier-bergerie`
     - [Atelier (Électrique)](https://todo.jaume-eric.com/objets/4c0a0208-43a3-4435-b402-c2b1df1b4bff) `ferme-atelier-electrique`
-  - [Maison](https://todo.jaume-eric.com/objets/7bea609d-0082-490e-ab61-ecaa8dfbf84a) `maison` — 3 équipement(s)
+  - [Maison](https://todo.jaume-eric.com/objets/7bea609d-0082-490e-ab61-ecaa8dfbf84a) `maison` — 2 équipement(s)
     - [Auvent](https://todo.jaume-eric.com/objets/38b170ac-5a5d-48dc-9e1d-b6b41c1aea8b) `maison-auvent`
     - [Entrée](https://todo.jaume-eric.com/objets/919eaf13-32df-464e-b5da-e19b7c4499f7) `maison-entree`
     - [WC RDC](https://todo.jaume-eric.com/objets/0d29270c-d94a-4c52-a6c6-f6f164ac657d) `maison-wc-rdc`

@@ -1,16 +1,4 @@
 equipements:
-  - id: ipx800
-    nom: Contrôleur domotique IPX800
-    categorie: domotique
-    fabricant: GCE Electronics
-    modele: IPX800
-    zone: maison
-    a_confirmer: true
-    reseau:
-      reseau: lan
-      ip: 192.168.1.50
-      admin: http://192.168.1.50:8080/admin/
-
   - id: alarme-ajax
     nom: Centrale d'alarme Ajax
     categorie: securite
