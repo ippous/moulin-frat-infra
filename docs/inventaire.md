@@ -1,0 +1,22 @@
+<!-- Fichier généré par tools/build.py — ne pas éditer à la main. -->
+
+
+# Inventaire des équipements
+
+⚠️ = à confirmer sur place.
+
+
+## Le Moulin Frat › La ferme (maison)
+
+| Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |
+|---|---|---|---|---|
+| Contrôleur domotique IPX800 ⚠️ `ipx800` | domotique | GCE Electronics IPX800 | — | 192.168.1.50 |
+| Centrale d'alarme Ajax ⚠️ `alarme-ajax` | securite | Ajax Systems | — | — |
+
+## Le Moulin Frat › Local / point de pompage
+
+| Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |
+|---|---|---|---|---|
+| Module de commande de pompage IRRICALL GSM ⚠️ `irricall-gsm` | automate | Anjou Automation IRRICALL GSM | td-ferme-c03 (Départ annexe / pompage) | — |
+| Pompe 1 ⚠️ `pompe-1` | pompe | — | — | — |
+| Pompe 2 ⚠️ `pompe-2` | pompe | — | — | — |

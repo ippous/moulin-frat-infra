@@ -1,0 +1,14 @@
+# Réseaux du site. Ne jamais mettre de mot de passe ici.
+reseaux:
+  - id: lan
+    nom: LAN principal
+    cidr: 192.168.1.0/24
+    passerelle: 192.168.1.1
+    a_confirmer: true
+    notes: Plage DHCP et réservations à relever sur la box.
+
+wifi: []
+#  - ssid: MonSSID
+#    reseau: lan
+#    bandes: [2.4GHz, 5GHz]
+#    secret: "gestionnaire de mots de passe > Moulin > Wi-Fi"

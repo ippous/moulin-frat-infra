@@ -1,0 +1,29 @@
+equipements:
+  - id: irricall-gsm
+    nom: Module de commande de pompage IRRICALL GSM
+    categorie: automate
+    zone: pompage
+    fabricant: Anjou Automation
+    modele: IRRICALL GSM
+    circuit: td-ferme-c03
+    a_confirmer: true
+    documentation:
+      - Manuel utilisateur v2.1 (10/05/2017)
+      - "Dossier Anjou Automation : devis O202200019, BL C202200070"
+    communication:
+      type: gsm
+      secret: "gestionnaire de mots de passe > Moulin > IRRICALL (n° SIM, codes)"
+    liaisons: [pompe-1, pompe-2]
+    notes: Piloté par SMS ; application Android en développement (dépôt ippous/irricall).
+
+  - id: pompe-1
+    nom: Pompe 1
+    categorie: pompe
+    zone: pompage
+    a_confirmer: true
+
+  - id: pompe-2
+    nom: Pompe 2
+    categorie: pompe
+    zone: pompage
+    a_confirmer: true

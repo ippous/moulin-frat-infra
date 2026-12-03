@@ -1,0 +1,191 @@
+#!/usr/bin/env python3
+"""Valide l'inventaire du Moulin Frat et génère la documentation dans docs/.
+
+Usage :
+    python tools/build.py           # valide puis régénère docs/
+    python tools/build.py --check   # valide seulement (code retour != 0 si erreur)
+"""
+from __future__ import annotations
+
+import ipaddress
+import json
+import sys
+from pathlib import Path
+
+import yaml
+from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parent.parent
+INV = ROOT / "inventaire"
+SCHEMA = ROOT / "schema"
+DOCS = ROOT / "docs"
+
+errors: list[str] = []
+
+
+def load(path: Path):
+    with path.open(encoding="utf-8") as f:
+        return yaml.safe_load(f) or {}
+
+
+def validate(data, schema_name: str, where: Path):
+    schema = json.loads((SCHEMA / schema_name).read_text(encoding="utf-8"))
+    for e in Draft202012Validator(schema).iter_errors(data):
+        loc = "/".join(str(p) for p in e.absolute_path) or "(racine)"
+        errors.append(f"{where.relative_to(ROOT)} : {loc} : {e.message}")
+
+
+# ---------------------------------------------------------------- chargement
+zones_file = INV / "zones.yaml"
+zones_doc = load(zones_file)
+validate(zones_doc, "zones.schema.json", zones_file)
+zones = {z["id"]: z for z in zones_doc.get("zones", [])}
+
+reseau_file = INV / "reseau.yaml"
+reseau_doc = load(reseau_file)
+validate(reseau_doc, "reseau.schema.json", reseau_file)
+reseaux = {r["id"]: r for r in reseau_doc.get("reseaux", [])}
+
+tableaux, circuits = {}, {}
+for f in sorted((INV / "tableaux").glob("*.yaml")):
+    t = load(f)
+    validate(t, "tableau.schema.json", f)
+    tableaux[t["id"]] = t
+    for p in t.get("protections", []):
+        for c in p.get("circuits", []):
+            c["_tableau"], c["_protection"] = t["id"], p["id"]
+            circuits[c["id"]] = c
+
+equipements = {}
+for f in sorted((INV / "equipements").glob("*.yaml")):
+    doc = load(f)
+    validate(doc, "equipements.schema.json", f)
+    for e in doc.get("equipements", []):
+        if e["id"] in equipements:
+            errors.append(f"identifiant d'équipement en double : {e['id']}")
+        e["_fichier"] = f.name
+        equipements[e["id"]] = e
+
+# ------------------------------------------------------- cohérence croisée
+all_ids = [*zones, *reseaux, *tableaux, *circuits, *equipements]
+dups = {i for i in all_ids if all_ids.count(i) > 1}
+for d in sorted(dups):
+    errors.append(f"identifiant utilisé plusieurs fois : {d}")
+
+for z in zones.values():
+    if z.get("parent") and z["parent"] not in zones:
+        errors.append(f"zone {z['id']} : parent inconnu « {z['parent']} »")
+
+for t in tableaux.values():
+    if t["zone"] not in zones:
+        errors.append(f"tableau {t['id']} : zone inconnue « {t['zone']} »")
+    if t.get("alimente_par") and t["alimente_par"] not in circuits:
+        errors.append(f"tableau {t['id']} : circuit amont inconnu « {t['alimente_par']} »")
+
+ips: dict[str, str] = {}
+for e in equipements.values():
+    if e.get("zone") and e["zone"] not in zones:
+        errors.append(f"équipement {e['id']} : zone inconnue « {e['zone']} »")
+    if e.get("circuit") and e["circuit"] not in circuits:
+        errors.append(f"équipement {e['id']} : circuit inconnu « {e['circuit']} »")
+    for l in e.get("liaisons", []):
+        if l not in equipements:
+            errors.append(f"équipement {e['id']} : liaison vers équipement inconnu « {l} »")
+    net = e.get("reseau")
+    if net:
+        r = reseaux.get(net["reseau"])
+        if not r:
+            errors.append(f"équipement {e['id']} : réseau inconnu « {net['reseau']} »")
+        elif net.get("ip"):
+            if ipaddress.ip_address(net["ip"]) not in ipaddress.ip_network(r["cidr"]):
+                errors.append(f"équipement {e['id']} : IP {net['ip']} hors de {r['cidr']}")
+            if net["ip"] in ips:
+                errors.append(f"IP {net['ip']} attribuée à {ips[net['ip']]} et {e['id']}")
+            ips[net["ip"]] = e["id"]
+
+if errors:
+    print("Inventaire invalide :", *errors, sep="\n  - ")
+    sys.exit(1)
+print(f"OK : {len(zones)} zones, {len(tableaux)} tableaux, {len(circuits)} circuits, "
+      f"{len(equipements)} équipements.")
+if "--check" in sys.argv:
+    sys.exit(0)
+
+# --------------------------------------------------------------- génération
+HEADER = "<!-- Fichier généré par tools/build.py — ne pas éditer à la main. -->\n\n"
+flag = lambda o: " ⚠️" if o.get("a_confirmer") else ""
+mid = lambda s: s.replace("-", "_")
+
+
+def zone_path(zid: str) -> str:
+    parts = []
+    while zid:
+        parts.append(zones[zid]["nom"])
+        zid = zones[zid].get("parent")
+    return " › ".join(reversed(parts))
+
+
+DOCS.mkdir(exist_ok=True)
+
+# inventaire.md
+lines = [HEADER, "# Inventaire des équipements\n\n⚠️ = à confirmer sur place.\n"]
+for zid in zones:
+    items = [e for e in equipements.values() if e.get("zone") == zid]
+    if not items:
+        continue
+    lines.append(f"\n## {zone_path(zid)}\n\n| Équipement | Catégorie | Fabricant / modèle | Alimentation | Réseau |\n|---|---|---|---|---|")
+    for e in items:
+        fab = " ".join(x for x in (e.get("fabricant"), e.get("modele")) if x) or "—"
+        circ = e.get("circuit")
+        alim = f"{circ} ({circuits[circ]['libelle']})" if circ else "—"
+        ip = e.get("reseau", {}).get("ip", "—")
+        nom = f"[{e['nom']}]({e['carnet']})" if e.get("carnet") else e["nom"]
+        lines.append(f"| {nom}{flag(e)} `{e['id']}` | {e.get('categorie','—')} | {fab} | {alim} | {ip} |")
+sans_zone = [e for e in equipements.values() if not e.get("zone")]
+if sans_zone:
+    lines.append("\n## Sans zone\n")
+    lines += [f"- {e['nom']} `{e['id']}`" for e in sans_zone]
+(DOCS / "inventaire.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+# electrique.md (Mermaid : tableau → protection → circuit → équipements)
+m = ["```mermaid", "flowchart LR"]
+for t in tableaux.values():
+    m.append(f'  {mid(t["id"])}[["{t["nom"]}{flag(t)}"]]')
+    if t.get("alimente_par"):
+        m.append(f"  {mid(t['alimente_par'])} --> {mid(t['id'])}")
+    for p in t.get("protections", []):
+        lib = f"{p['type']} {p.get('calibre_a','?')}A"
+        if p.get("sensibilite_ma"):
+            lib += f" {p['sensibilite_ma']}mA"
+        m.append(f'  {mid(p["id"])}{{"{lib}"}}')
+        m.append(f"  {mid(t['id'])} --> {mid(p['id'])}")
+        for c in p.get("circuits", []):
+            m.append(f'  {mid(c["id"])}("{c["id"]}<br/>{c["libelle"]} — {c.get("calibre_a","?")}A{flag(c)}")')
+            m.append(f"  {mid(p['id'])} --> {mid(c['id'])}")
+for e in equipements.values():
+    if e.get("circuit"):
+        m.append(f'  {mid(e["id"])}["{e["nom"]}{flag(e)}"]')
+        m.append(f"  {mid(e['circuit'])} --> {mid(e['id'])}")
+    for l in e.get("liaisons", []):
+        m.append(f'  {mid(l)}["{equipements[l]["nom"]}{flag(equipements[l])}"]')
+        m.append(f"  {mid(e['id'])} -.-> {mid(l)}")
+m.append("```")
+(DOCS / "electrique.md").write_text(
+    HEADER + "# Schéma électrique\n\nTrait plein : alimentation. Pointillé : commande / liaison.\n\n"
+    + "\n".join(m) + "\n", encoding="utf-8")
+
+# reseau.md
+r = [HEADER, "# Réseau\n"]
+for net in reseaux.values():
+    r.append(f"\n## {net['nom']}{flag(net)} — `{net['cidr']}`\n")
+    if net.get("passerelle"):
+        r.append(f"Passerelle : {net['passerelle']}\n")
+    r.append("| IP | Équipement | Administration |\n|---|---|---|")
+    rows = [(e["reseau"].get("ip", ""), e) for e in equipements.values()
+            if e.get("reseau", {}).get("reseau") == net["id"]]
+    for ip, e in sorted(rows, key=lambda x: ipaddress.ip_address(x[0]) if x[0] else ipaddress.ip_address("0.0.0.0")):
+        admin = e["reseau"].get("admin", "—")
+        r.append(f"| {ip or 'DHCP'} | {e['nom']} `{e['id']}` | {admin} |")
+(DOCS / "reseau.md").write_text("\n".join(r) + "\n", encoding="utf-8")
+
+print("docs/ régénéré.")

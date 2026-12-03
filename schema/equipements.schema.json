@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["equipements"],
+  "properties": {
+    "equipements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "nom"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+          "nom": {"type": "string"},
+          "categorie": {"enum": ["automate", "pompe", "domotique", "securite", "reseau", "eclairage", "chauffage", "eau-chaude", "electromenager", "audio-video", "capteur", "energie", "autre"]},
+          "zone": {"type": "string"},
+          "fabricant": {"type": "string"},
+          "modele": {"type": "string"},
+          "numero_serie": {"type": "string"},
+          "mise_en_service": {"type": "string"},
+          "circuit": {"type": "string", "description": "id du circuit qui l'alimente"},
+          "puissance_w": {"type": "number"},
+          "reseau": {
+            "type": "object",
+            "required": ["reseau"],
+            "additionalProperties": false,
+            "properties": {
+              "reseau": {"type": "string"},
+              "ip": {"type": "string", "format": "ipv4"},
+              "mac": {"type": "string"},
+              "admin": {"type": "string"}
+            }
+          },
+          "communication": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "type": {"type": "string"},
+              "secret": {"type": "string", "description": "Où trouver les secrets, jamais les secrets eux-mêmes"}
+            }
+          },
+          "liaisons": {"type": "array", "items": {"type": "string"}},
+          "documentation": {"type": "array", "items": {"type": "string"}},
+          "carnet": {"type": "string"},
+          "a_confirmer": {"type": "boolean"},
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  }
+}

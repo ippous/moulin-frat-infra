@@ -1,0 +1,42 @@
+# Arborescence des lieux du Moulin Frat.
+# parent: id d'une autre zone (vide pour la racine).
+zones:
+  - id: moulin-frat
+    nom: Le Moulin Frat
+    type: propriete
+
+  - id: ferme
+    nom: La ferme (maison)
+    type: batiment
+    parent: moulin-frat
+
+  - id: annexe
+    nom: Annexe
+    type: batiment
+    parent: moulin-frat
+
+  - id: salle-sport
+    nom: Salle de sport
+    type: piece
+    parent: annexe
+
+  - id: pool-house
+    nom: PoolHouse
+    type: piece
+    parent: annexe
+
+  - id: carriere
+    nom: Carrière
+    type: exterieur
+    parent: moulin-frat
+
+  - id: patures
+    nom: Pâtures et prairies
+    type: exterieur
+    parent: moulin-frat
+
+  - id: pompage
+    nom: Local / point de pompage
+    type: exterieur
+    parent: moulin-frat
+    a_confirmer: true
