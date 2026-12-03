@@ -66,6 +66,7 @@ Carte des parcelles et bâtiments : [`geo/`](../geo/) (GitHub affiche les fichie
     - [Terrasse](https://todo.jaume-eric.com/objets/223ff367-ab6e-43f7-8ee8-d0c9d02cc0dc) `annexe-terrasse`
   - [Pont](https://todo.jaume-eric.com/objets/a48e7269-df23-4e64-aac3-9ae2a63a77bc) `pont`
     - [Portail (pont)](https://todo.jaume-eric.com/objets/2114f129-ac58-4889-856d-ff85d043b7d1) `pont-portail`
+  - [Passerelle](https://todo.jaume-eric.com/objets/99b285de-2355-4623-80fc-1a8aab36ca61) `passerelle` — parcelle MD 0293 (Entre les parcelles MD 0293 et MD 0292)
   - [Portail](https://todo.jaume-eric.com/objets/1c8853fa-1933-4481-aea2-ee92eba84afd) `portail`
   - [Turbine](https://todo.jaume-eric.com/objets/f6cebf9b-14a9-4c2a-80dc-b28034640780) `turbine` — 1 équipement(s)
 

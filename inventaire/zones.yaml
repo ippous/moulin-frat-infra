@@ -306,6 +306,13 @@ zones:
   type: exterieur
   parent: pont
   carnet: https://todo.jaume-eric.com/objets/2114f129-ac58-4889-856d-ff85d043b7d1
+- id: passerelle
+  nom: Passerelle
+  type: exterieur
+  parent: moulin-frat
+  parcelle: 89352000MD0293
+  emplacement: Entre les parcelles MD 0293 et MD 0292
+  carnet: https://todo.jaume-eric.com/objets/99b285de-2355-4623-80fc-1a8aab36ca61
 - id: portail
   nom: Portail
   type: exterieur
